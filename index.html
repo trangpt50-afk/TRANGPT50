@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Đấu trường Văn học</title>
-    <meta name="description" content="Đấu trường Văn học – Đổi mới cách học – Nâng tầm tư duy (Ngữ văn 10 Tập 2 - Kết nối tri thức với cuộc sống 2026)." />
-    <meta property="og:title" content="Đấu trường Văn học" />
+    <title>ĐẤU TRƯỜNG VĂN HỌC</title>
+    <meta name="description" content="ĐẤU TRƯỜNG VĂN HỌC – Đổi mới cách học – Nâng tầm tư duy (Ngữ văn 10 Tập 2 - Kết nối tri thức với cuộc sống 2026)." />
+    <meta property="og:title" content="ĐẤU TRƯỜNG VĂN HỌC" />
     <meta property="og:description" content="Đấu trường Văn học – Đổi mới cách học – Nâng tầm tư duy. Ứng dụng học tập và trò chơi trắc nghiệm môn Ngữ văn 10 Tập 2." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -51,64 +51,82 @@
       * { box-sizing: border-box; }
       body {
         margin: 0;
-        background-color: #F8FAFC;
-        background-image: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 180px, #F8FAFC 100%);
+        background-color: #DCEEFF;
+        background-image: linear-gradient(135deg, #DCEEFF 0%, #F8FAFC 48%, #EAFBF1 100%);
+        background-attachment: fixed;
         color: #1E293B;
         font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
         -webkit-font-smoothing: antialiased;
       }
       .study-card {
         background: #FFFFFF;
-        border: 1.5px solid #E2E8F0;
-        border-radius: 16px;
-        box-shadow: 0 4px 16px -2px rgba(30, 41, 59, 0.06), 0 2px 6px -1px rgba(43, 136, 255, 0.04);
-        transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1), border-color 160ms ease;
+        border: 2px solid #1E293B;
+        border-radius: 20px;
+        box-shadow: 0 5px 0 #1E293B;
+        transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1);
       }
       .study-card-interactive:hover {
         transform: translateY(-2px);
-        border-color: #CBD5E1;
-        box-shadow: 0 10px 24px -4px rgba(30, 41, 59, 0.09), 0 4px 10px -2px rgba(43, 136, 255, 0.08);
+        box-shadow: 0 7px 0 #1E293B;
       }
       .study-btn {
-        border: 1.5px solid #E2E8F0;
-        border-radius: 12px;
-        box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
-        transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease, border-color 140ms ease;
+        border: 2px solid #1E293B;
+        border-radius: 14px;
+        box-shadow: 0 3px 0 #1E293B;
+        transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
         cursor: pointer;
       }
       .study-btn:hover:not(:disabled) {
         transform: translateY(-1px);
-        box-shadow: 0 6px 14px rgba(15, 23, 42, 0.08);
+        box-shadow: 0 4px 0 #1E293B;
       }
       .study-btn:active:not(:disabled) {
-        transform: translateY(1px);
-        box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+        transform: translateY(2px);
+        box-shadow: 0 1px 0 #1E293B;
       }
       .study-btn:disabled {
         opacity: 0.55;
         cursor: not-allowed;
       }
       .study-btn:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
-        outline: 3px solid #2B88FF;
+        outline: 3px solid #FF7A2F;
         outline-offset: 2px;
+      }
+      .hero-title-3d {
+        text-shadow: 0 3px 0 rgba(30, 41, 59, 0.2), 0 6px 14px rgba(43, 136, 255, 0.14);
+        letter-spacing: 0.02em;
+      }
+      .brand-title-display {
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        text-shadow: 0 2px 0 #1E293B;
       }
       .tabular-nums { font-variant-numeric: tabular-nums; }
       .font-literary { font-family: 'Lora', Georgia, serif; }
       .nav-scroll::-webkit-scrollbar { height: 4px; }
-      .nav-scroll::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 999px; }
+      .nav-scroll::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.45); border-radius: 999px; }
       .line-segment {
-        border: 1.5px solid #E2E8F0;
-        border-radius: 12px;
-        transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+        border: 2px solid #1E293B;
+        border-radius: 14px;
+        box-shadow: 0 3px 0 #1E293B;
+        transition: background-color 150ms ease, transform 120ms ease;
       }
       .line-segment:hover {
         background-color: #F8FAFC;
-        border-color: #2B88FF;
+        transform: translateY(-1px);
       }
       .line-segment.active {
         background-color: #EBF4FF;
-        border: 1.5px solid #2B88FF;
-        box-shadow: 0 4px 12px rgba(43, 136, 255, 0.12);
+        border: 2px solid #1E293B;
+        box-shadow: 0 4px 0 #2B88FF;
+      }
+      .hero-artwork {
+        animation: heroGentlePan 14s ease-in-out infinite alternate;
+        transform-origin: center center;
+      }
+      @keyframes heroGentlePan {
+        0% { transform: scale(1) translateY(0px); }
+        100% { transform: scale(1.04) translateY(-2px); }
       }
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after {
@@ -122,69 +140,80 @@
     <!-- Fireworks Celebration Canvas -->
     <canvas id="fireworks-canvas" class="fixed inset-0 pointer-events-none z-50 hidden"></canvas>
 
-    <!-- Top Navigation Bar -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#E2E8F0] shadow-[0_2px_12px_rgba(15,23,42,0.04)]">
-      <div class="h-1 w-full" style="background: linear-gradient(90deg, #FF7A2F 0%, #FF7A2F 33.33%, #2B88FF 33.33%, #2B88FF 66.66%, #28C76F 66.66%, #28C76F 100%);" aria-hidden="true"></div>
-      <div class="max-w-[1380px] mx-auto px-4 lg:px-6 py-2.5 flex flex-wrap xl:flex-nowrap items-center justify-between gap-3">
-        <!-- Left: Modern 3-Tone FPT Bright SVG Logo + Brand + Slogan -->
-        <div class="flex items-center gap-3 min-w-0 shrink-0">
-          <div class="w-11 h-11 rounded-xl bg-white border border-[#E2E8F0] shadow-[0_3px_10px_rgba(43,136,255,0.12)] flex items-center justify-center shrink-0" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M5 23.5L9.5 8.5H15L10.5 23.5H5Z" fill="#2B88FF"/>
-              <path d="M13 23.5L17.5 6.5H23L18.5 23.5H13Z" fill="#FF7A2F"/>
-              <path d="M21 23.5L24.5 10.5H29.5L26 23.5H21Z" fill="#28C76F"/>
-              <rect x="4" y="25.5" width="24" height="2.2" rx="1.1" fill="#1E293B" fill-opacity="0.14"/>
-            </svg>
+    <!-- Top Navigation Bar (Full-bleed FPT Blue bar matching reference layout) -->
+    <header class="sticky top-0 z-40 bg-[#2B88FF] border-b-[3px] border-[#1E293B] shadow-[0_4px_0_rgba(30,41,59,0.12)]">
+      <div class="h-1.5 w-full" style="background: linear-gradient(90deg, #FF7A2F 0%, #FF7A2F 33.33%, #FFFFFF 33.33%, #FFFFFF 66.66%, #28C76F 66.66%, #28C76F 100%);" aria-hidden="true"></div>
+      <div class="max-w-[1380px] mx-auto px-4 lg:px-6 py-2.5 space-y-2">
+        <!-- Row 1: Brand Left + User Account Info + Gamification Pills -->
+        <div class="flex flex-wrap items-center justify-between gap-2.5">
+          <!-- Left: White Logo Badge + Uppercase Brand + Slogan -->
+          <div class="flex items-center gap-3 min-w-0 shrink-0">
+            <div class="w-12 h-11 rounded-xl bg-white border-2 border-[#1E293B] shadow-[0_3px_0_#1E293B] flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 23.5L9.5 8.5H15L10.5 23.5H5Z" fill="#2B88FF"/>
+                <path d="M13 23.5L17.5 6.5H23L18.5 23.5H13Z" fill="#FF7A2F"/>
+                <path d="M21 23.5L24.5 10.5H29.5L26 23.5H21Z" fill="#28C76F"/>
+                <rect x="4" y="25.5" width="24" height="2.2" rx="1.1" fill="#1E293B" fill-opacity="0.18"/>
+              </svg>
+            </div>
+            <div class="min-w-0">
+              <h1 class="text-base sm:text-xl font-extrabold text-white whitespace-nowrap leading-tight brand-title-display">
+                ĐẤU TRƯỜNG VĂN HỌC
+              </h1>
+              <p class="text-[11px] sm:text-xs font-semibold text-white/95 truncate">
+                Đổi mới cách học – Nâng tầm tư duy
+              </p>
+            </div>
           </div>
-          <div class="min-w-0">
-            <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-[#1E293B] whitespace-nowrap leading-tight">
-              Đấu trường <span class="text-[#2B88FF]">Văn học</span>
-            </h1>
-            <p class="text-[11px] sm:text-xs font-medium text-slate-600 truncate">
-              Đổi mới cách học – Nâng tầm tư duy
-            </p>
+
+          <!-- Right: Logged-in Student Info + Logout + Gamification Pills -->
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <div id="navbar-user-badge" class="hidden items-center gap-2 px-3 py-1 rounded-full bg-white border-2 border-[#1E293B] shadow-[0_2px_0_#1E293B] max-w-full">
+              <span class="w-2 h-2 rounded-full bg-[#28C76F] border border-[#1E293B] shrink-0"></span>
+              <span id="navbar-user-text" class="text-[11px] sm:text-xs font-extrabold text-[#1E293B] truncate max-w-[260px] sm:max-w-[380px]"></span>
+              <button type="button" onclick="logoutAccount()" class="px-2 py-0.5 rounded-full bg-[#FFF3EB] hover:bg-[#FF7A2F] text-[#C2410C] hover:text-white border border-[#1E293B] text-[10px] sm:text-[11px] font-extrabold transition-colors whitespace-nowrap cursor-pointer">
+                Đăng xuất / Đổi tài khoản
+              </button>
+            </div>
+            <div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF3EB] border-2 border-[#1E293B] shadow-[0_2px_0_#1E293B]" title="Xu kiến thức tích lũy">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF7A2F" stroke="#1E293B" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v10M9.5 9.5h5M9.5 14.5h5" stroke="#FFFFFF"/>
+              </svg>
+              <span id="stat-coins" class="font-mono font-extrabold text-sm text-[#1E293B] tabular-nums">0</span>
+            </div>
+            <div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EAFBF1] border-2 border-[#1E293B] shadow-[0_2px_0_#1E293B]" title="Chuỗi ngày học liên tiếp">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28C76F" stroke="#1E293B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2c.5 3.5-2 5.5-2 8.5a4 4 0 0 0 8 0c0-3-2-5-2-8.5-2 1.5-3 3.5-4 0Z"/>
+                <path d="M8.5 14.5A4.5 4.5 0 0 0 12 22a4.5 4.5 0 0 0 3.5-7.5"/>
+              </svg>
+              <span id="stat-streak" class="font-mono font-extrabold text-sm text-[#1E293B] tabular-nums">1 ngày</span>
+            </div>
+            <button id="btn-sound-toggle" type="button" onclick="toggleSound()" class="w-9 h-9 rounded-full bg-white border-2 border-[#1E293B] shadow-[0_2px_0_#1E293B] flex items-center justify-center hover:bg-[#FFF3EB] transition-colors shrink-0 cursor-pointer" aria-label="Bật hoặc tắt âm thanh" title="Bật/tắt âm thanh">
+              <span id="sound-icon"></span>
+            </button>
           </div>
         </div>
 
-        <!-- Center: Gamification Stats -->
-        <div class="flex items-center gap-2.5 shrink-0 order-2 xl:order-2">
-          <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#EAFBF1] border border-[#28C76F]/35 shadow-sm" title="Xu kiến thức tích lũy">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#28C76F" stroke="#15803D" stroke-width="2" aria-hidden="true">
-              <circle cx="12" cy="12" r="9"/>
-              <path d="M12 7v10M9.5 9.5h5M9.5 14.5h5" stroke="#FFFFFF"/>
-            </svg>
-            <span class="text-xs font-semibold text-slate-700 whitespace-nowrap">Xu:</span>
-            <span id="stat-coins" class="font-mono font-bold text-sm text-[#15803D] tabular-nums">0</span>
-          </div>
-          <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#FFF3EB] border border-[#FF7A2F]/35 shadow-sm" title="Chuỗi ngày học liên tiếp">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF7A2F" stroke="#C2410C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 2c.5 3.5-2 5.5-2 8.5a4 4 0 0 0 8 0c0-3-2-5-2-8.5-2 1.5-3 3.5-4 0Z"/>
-              <path d="M8.5 14.5A4.5 4.5 0 0 0 12 22a4.5 4.5 0 0 0 3.5-7.5"/>
-            </svg>
-            <span class="text-xs font-semibold text-slate-700 whitespace-nowrap">Streak:</span>
-            <span id="stat-streak" class="font-mono font-bold text-sm text-[#C2410C] tabular-nums">1 ngày</span>
-          </div>
-          <button id="btn-sound-toggle" type="button" onclick="toggleSound()" class="w-9 h-9 rounded-xl bg-white border border-[#E2E8F0] shadow-sm flex items-center justify-center hover:bg-[#EBF4FF] hover:border-[#2B88FF]/40 transition-colors shrink-0" aria-label="Bật hoặc tắt âm thanh" title="Bật/tắt âm thanh">
-            <span id="sound-icon"></span>
-          </button>
-        </div>
-
-        <!-- Right: 5 Main Tabs -->
-        <nav class="w-full xl:w-auto flex items-center gap-1.5 overflow-x-auto nav-scroll pb-1 xl:pb-0 order-3" aria-label="Điều hướng chính">
-          <button type="button" data-tab="knowledge" onclick="switchTab('knowledge')" class="tab-btn whitespace-nowrap shrink-0 px-3 py-2 text-xs sm:text-[13px] font-bold rounded-xl border transition-all">
+        <!-- Row 2: 6 Main Navigation Tabs -->
+        <nav class="w-full flex items-center gap-1.5 overflow-x-auto nav-scroll pb-0.5" aria-label="Điều hướng chính">
+          <button type="button" data-tab="knowledge" onclick="switchTab('knowledge')" class="tab-btn whitespace-nowrap shrink-0 px-3 py-1.5 text-xs sm:text-[13px] font-bold rounded-xl border-2 transition-all">
             1. Kiến thức & Đọc văn bản
           </button>
-          <button type="button" data-tab="game" onclick="switchTab('game')" class="tab-btn whitespace-nowrap shrink-0 px-3 py-2 text-xs sm:text-[13px] font-bold rounded-xl border transition-all">
+          <button type="button" data-tab="game" onclick="switchTab('game')" class="tab-btn whitespace-nowrap shrink-0 px-3 py-1.5 text-xs sm:text-[13px] font-bold rounded-xl border-2 transition-all">
             2. Luyện game 6 bài
           </button>
-          <button type="button" data-tab="exam" onclick="switchTab('exam')" class="tab-btn whitespace-nowrap shrink-0 px-3 py-2 text-xs sm:text-[13px] font-bold rounded-xl border transition-all">
+          <button type="button" data-tab="exam" onclick="switchTab('exam')" class="tab-btn whitespace-nowrap shrink-0 px-3 py-1.5 text-xs sm:text-[13px] font-bold rounded-xl border-2 transition-all">
             3. Phòng thi thử (50 câu)
           </button>
-          <button type="button" data-tab="notebook" onclick="switchTab('notebook')" class="tab-btn whitespace-nowrap shrink-0 px-3 py-2 text-xs sm:text-[13px] font-bold rounded-xl border transition-all">
+          <button type="button" data-tab="notebook" onclick="switchTab('notebook')" class="tab-btn whitespace-nowrap shrink-0 px-3 py-1.5 text-xs sm:text-[13px] font-bold rounded-xl border-2 transition-all">
             4. Sổ tay cá nhân
           </button>
-          <button type="button" data-tab="mistakes" onclick="switchTab('mistakes')" class="tab-btn whitespace-nowrap shrink-0 px-3 py-2 text-xs sm:text-[13px] font-bold rounded-xl border transition-all">
+          <button type="button" data-tab="mistakes" onclick="switchTab('mistakes')" class="tab-btn whitespace-nowrap shrink-0 px-3 py-1.5 text-xs sm:text-[13px] font-bold rounded-xl border-2 transition-all">
             5. Câu làm sai (<span id="mistake-count-badge" class="tabular-nums">0</span>)
+          </button>
+          <button type="button" data-tab="history" onclick="switchTab('history')" class="tab-btn whitespace-nowrap shrink-0 px-3 py-1.5 text-xs sm:text-[13px] font-bold rounded-xl border-2 transition-all">
+            📜 Lịch sử làm bài
           </button>
         </nav>
       </div>
@@ -197,22 +226,83 @@
       <section id="view-exam" class="tab-view hidden"></section>
       <section id="view-notebook" class="tab-view hidden"></section>
       <section id="view-mistakes" class="tab-view hidden"></section>
+      <section id="view-history" class="tab-view hidden"></section>
     </main>
 
     <!-- Footer -->
-    <footer class="border-t border-[#E2E8F0] bg-white py-4 px-4 mt-8">
+    <footer class="border-t-2 border-[#1E293B] bg-white py-4 px-4 mt-8">
       <div class="max-w-[1320px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-600">
-        <p class="font-semibold text-[#1E293B]">Đấu trường văn học · Đổi mới cách học – Nâng tầm tư duy</p>
-        <div class="flex items-center gap-4">
-          <button type="button" onclick="openImportModal(null)" class="font-semibold text-[#2B88FF] underline underline-offset-2 hover:text-[#1D6FE0]">Nạp bộ đề (.txt / .docx)</button>
-          <button type="button" onclick="confirmResetProgress()" class="font-semibold text-rose-600 underline underline-offset-2 hover:text-rose-800">Đặt lại dữ liệu học</button>
+        <p class="font-extrabold text-[#1E293B] uppercase tracking-wide">ĐẤU TRƯỜNG VĂN HỌC · Đổi mới cách học – Nâng tầm tư duy</p>
+        <div class="flex flex-wrap items-center gap-4">
+          <button type="button" onclick="openTeacherCornerPinModal()" class="font-extrabold text-[#28C76F] underline underline-offset-2 hover:text-[#15803D] cursor-pointer">Góc Giáo Viên (PIN: 2026)</button>
+          <button type="button" onclick="openImportModal(null)" class="font-bold text-[#2B88FF] underline underline-offset-2 hover:text-[#1D6FE0] cursor-pointer">Nạp bộ đề (.txt / .docx)</button>
+          <button type="button" onclick="confirmResetProgress()" class="font-bold text-rose-600 underline underline-offset-2 hover:text-rose-800 cursor-pointer">Đặt lại dữ liệu học</button>
         </div>
       </div>
     </footer>
 
+    <!-- Mandatory Login Gate Overlay -->
+    <div id="login-gate" class="fixed inset-0 z-50 bg-[#DCEEFF]/90 backdrop-blur-sm hidden items-center justify-center p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="login-gate-title">
+      <div class="w-full max-w-lg rounded-[26px] border-[2.5px] border-[#1E293B] bg-[#FFF3EB] shadow-[0_8px_0_#1E293B] p-3 my-auto">
+        <div class="rounded-[18px] border-2 border-dashed border-[#FF7A2F]/60 bg-white p-5 sm:p-7">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-12 h-11 rounded-xl bg-[#2B88FF] border-2 border-[#1E293B] shadow-[0_3px_0_#1E293B] flex items-center justify-center shrink-0">
+              <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 23.5L9.5 8.5H15L10.5 23.5H5Z" fill="#FFFFFF"/>
+                <path d="M13 23.5L17.5 6.5H23L18.5 23.5H13Z" fill="#FF7A2F"/>
+                <path d="M21 23.5L24.5 10.5H29.5L26 23.5H21Z" fill="#28C76F"/>
+              </svg>
+            </div>
+            <div>
+              <p class="text-[11px] font-extrabold uppercase tracking-widest text-[#2B88FF]">CỔNG ĐĂNG NHẬP HỌC SINH</p>
+              <h2 id="login-gate-title" class="text-xl sm:text-2xl font-extrabold uppercase tracking-wide text-[#1E293B]">ĐẤU TRƯỜNG VĂN HỌC</h2>
+            </div>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slate-600 font-medium mb-4 leading-relaxed">
+            Vui lòng nhập đầy đủ thông tin để lưu lịch sử làm bài cá nhân và tự động gửi điểm về cho giáo viên phụ trách.
+          </p>
+
+          <form id="login-gate-form" onsubmit="submitLoginGate(event)" class="space-y-3.5" novalidate>
+            <div>
+              <label for="login-fullname" class="block text-xs font-extrabold text-[#1E293B] mb-1">
+                1. Họ và tên học sinh <span class="text-rose-600">*</span>
+              </label>
+              <input id="login-fullname" type="text" required placeholder="Ví dụ: Nguyễn Văn An" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-white text-sm font-semibold text-[#1E293B] placeholder:text-slate-400" />
+            </div>
+
+            <div>
+              <label for="login-email" class="block text-xs font-extrabold text-[#1E293B] mb-1">
+                2. Địa chỉ Gmail <span class="text-rose-600">*</span>
+              </label>
+              <input id="login-email" type="email" required placeholder="Ví dụ: nguyenvanan@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-white text-sm font-semibold text-[#1E293B] placeholder:text-slate-400" />
+              <p class="text-[11px] text-slate-500 mt-1">Chấp nhận mọi đuôi email hợp lệ có dấu @, hệ thống tự động chuyển về chữ thường.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="login-class" class="block text-xs font-extrabold text-[#1E293B] mb-1">3. Lớp</label>
+                <input id="login-class" type="text" placeholder="Ví dụ: 10A1" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-white text-sm font-semibold text-[#1E293B] placeholder:text-slate-400" />
+              </div>
+              <div>
+                <label for="login-teacher" class="block text-xs font-extrabold text-[#1E293B] mb-1">4. Tên giáo viên</label>
+                <input id="login-teacher" type="text" placeholder="Ví dụ: Cô Trang" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-white text-sm font-semibold text-[#1E293B] placeholder:text-slate-400" />
+              </div>
+            </div>
+
+            <p id="login-gate-error" class="hidden text-xs font-extrabold text-rose-700 bg-[#FFF1F2] border-2 border-rose-500 rounded-xl px-3 py-2"></p>
+
+            <button type="submit" class="study-btn w-full py-3 bg-[#28C76F] hover:bg-[#20B361] text-white text-sm sm:text-base font-extrabold uppercase tracking-wide">
+              Vào Đấu Trường Văn Học →
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
     <!-- In-page Modal Container -->
     <div id="modal-backdrop" class="fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-[2px] hidden items-center justify-center p-4" role="dialog" aria-modal="true">
-      <div id="modal-card" class="study-card w-full max-w-lg p-6 bg-white max-h-[90vh] overflow-y-auto"></div>
+      <div id="modal-card" class="study-card w-full max-w-2xl p-6 bg-white max-h-[90vh] overflow-y-auto"></div>
     </div>
 
     <!-- Toast Notification -->
@@ -969,10 +1059,13 @@
       ];
 
       // =========================================================================
-      // 4. TRẠNG THÁI HỆ THỐNG & LƯU TRỮ LOCALSTORAGE
+      // 4. TRẠNG THÁI HỆ THỐNG, ĐĂNG NHẬP & ĐỒNG BỘ GOOGLE SHEETS
       // =========================================================================
       const STORAGE_KEY = 'dau_truong_van_hoc_v2026';
       const LEGACY_STORAGE_KEY = 'hoc_van_cung_co_trang_v2026';
+      const GLOBAL_SCORES_KEY = 'dau_truong_van_hoc_all_scores_v2026';
+      const GOOGLE_SCRIPT_URL = '[DÁN_LINK_WEB_APP_URL_CỦA_BẠN_VÀO_ĐÂY]';
+      const TEACHER_PIN = '2026';
 
       function getTodayKey() {
         const d = new Date();
@@ -993,6 +1086,14 @@
 
       function defaultState() {
         return {
+          user: {
+            fullName: '',
+            email: '',
+            className: '',
+            teacherName: ''
+          },
+          studentName: '',
+          studentClass: '',
           coins: 0,
           streak: 1,
           lastStudyDate: getTodayKey(),
@@ -1000,6 +1101,7 @@
           masteredLessons: [],
           solvedIds: [],
           wrongBank: [],
+          attemptHistory: [],
           customQuestions: [],
           notes: [
             {
@@ -1028,7 +1130,17 @@
           const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY);
           if (!raw) return defaultState();
           const parsed = JSON.parse(raw);
-          return Object.assign(defaultState(), parsed);
+          const merged = Object.assign(defaultState(), parsed);
+          if (!merged.user || typeof merged.user !== 'object') {
+            merged.user = {
+              fullName: merged.studentName || '',
+              email: '',
+              className: merged.studentClass || '',
+              teacherName: ''
+            };
+          }
+          if (!Array.isArray(merged.attemptHistory)) merged.attemptHistory = [];
+          return merged;
         } catch (e) {
           return defaultState();
         }
@@ -1043,6 +1155,218 @@
           // Ignore quota errors
         }
         updateHeaderStats();
+      }
+
+      function loadGlobalScores() {
+        try {
+          const raw = localStorage.getItem(GLOBAL_SCORES_KEY);
+          const arr = raw ? JSON.parse(raw) : [];
+          return Array.isArray(arr) ? arr : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function saveGlobalScores(list) {
+        try {
+          localStorage.setItem(GLOBAL_SCORES_KEY, JSON.stringify(list));
+        } catch (e) {
+          // Ignore quota errors
+        }
+      }
+
+      function getCurrentUser() {
+        const u = state.user || {};
+        return {
+          fullName: (u.fullName || state.studentName || '').trim(),
+          email: (u.email || '').trim().toLowerCase(),
+          className: (u.className || state.studentClass || '').trim(),
+          teacherName: (u.teacherName || '').trim()
+        };
+      }
+
+      function isLoggedIn() {
+        const u = getCurrentUser();
+        return Boolean(u.fullName && u.email && u.email.includes('@'));
+      }
+
+      function updateNavbarUserBadge() {
+        const badge = document.getElementById('navbar-user-badge');
+        const textEl = document.getElementById('navbar-user-text');
+        if (!badge || !textEl) return;
+        if (!isLoggedIn()) {
+          badge.classList.add('hidden');
+          badge.classList.remove('flex');
+          textEl.textContent = '';
+          return;
+        }
+        const u = getCurrentUser();
+        const parts = [u.fullName];
+        if (u.className) parts.push(`Lớp ${u.className}`);
+        parts.push(`GV: ${u.teacherName || 'Cô Trang'}`);
+        textEl.textContent = parts.join(' · ');
+        badge.classList.remove('hidden');
+        badge.classList.add('flex');
+      }
+
+      function openLoginGate(prefill = true) {
+        const gate = document.getElementById('login-gate');
+        if (!gate) return;
+        const u = getCurrentUser();
+        const nameEl = document.getElementById('login-fullname');
+        const emailEl = document.getElementById('login-email');
+        const classEl = document.getElementById('login-class');
+        const teacherEl = document.getElementById('login-teacher');
+        const errEl = document.getElementById('login-gate-error');
+        if (prefill) {
+          if (nameEl) nameEl.value = u.fullName || '';
+          if (emailEl) emailEl.value = u.email || '';
+          if (classEl) classEl.value = u.className || '';
+          if (teacherEl) teacherEl.value = u.teacherName || '';
+        }
+        if (errEl) {
+          errEl.textContent = '';
+          errEl.classList.add('hidden');
+        }
+        gate.classList.remove('hidden');
+        gate.classList.add('flex');
+        if (nameEl && !nameEl.value) nameEl.focus();
+      }
+
+      function closeLoginGate() {
+        const gate = document.getElementById('login-gate');
+        if (!gate) return;
+        gate.classList.add('hidden');
+        gate.classList.remove('flex');
+      }
+
+      function submitLoginGate(e) {
+        e.preventDefault();
+        const nameEl = document.getElementById('login-fullname');
+        const emailEl = document.getElementById('login-email');
+        const classEl = document.getElementById('login-class');
+        const teacherEl = document.getElementById('login-teacher');
+        const errEl = document.getElementById('login-gate-error');
+
+        const fullName = nameEl ? nameEl.value.trim() : '';
+        const email = emailEl ? emailEl.value.trim().toLowerCase() : '';
+        const className = classEl ? classEl.value.trim() : '';
+        const teacherName = (teacherEl ? teacherEl.value.trim() : '') || 'Cô Trang';
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        let errorMsg = '';
+        if (!fullName) {
+          errorMsg = 'Vui lòng nhập Họ và tên học sinh.';
+        } else if (!email || !email.includes('@') || !emailPattern.test(email)) {
+          errorMsg = 'Vui lòng nhập đúng định dạng địa chỉ Gmail/Email có dấu @ (ví dụ: ten@gmail.com).';
+        }
+
+        if (errorMsg) {
+          if (errEl) {
+            errEl.textContent = errorMsg;
+            errEl.classList.remove('hidden');
+          }
+          return;
+        }
+
+        if (emailEl) emailEl.value = email;
+        state.user = { fullName, email, className, teacherName };
+        state.studentName = fullName;
+        state.studentClass = className;
+        saveState();
+        updateNavbarUserBadge();
+        closeLoginGate();
+        playSound('win');
+        showToast(`Chào mừng ${fullName} đã vào ĐẤU TRƯỜNG VĂN HỌC!`, 'success');
+        renderCurrentTab();
+      }
+
+      function logoutAccount() {
+        state.user = { fullName: '', email: '', className: '', teacherName: '' };
+        state.studentName = '';
+        state.studentClass = '';
+        saveState();
+        updateNavbarUserBadge();
+        openLoginGate(true);
+        showToast('Đã đăng xuất. Vui lòng đăng nhập tài khoản khác để tiếp tục.', 'info');
+      }
+
+      function formatDateTimeVN(ts) {
+        const d = new Date(ts || Date.now());
+        const dd = String(d.getDate()).padStart(2, '0');
+        const mm = String(d.getMonth() + 1).padStart(2, '0');
+        const yyyy = d.getFullYear();
+        const hh = String(d.getHours()).padStart(2, '0');
+        const min = String(d.getMinutes()).padStart(2, '0');
+        const ss = String(d.getSeconds()).padStart(2, '0');
+        return `${dd}/${mm}/${yyyy} · ${hh}:${min}:${ss}`;
+      }
+
+      function recordAndSyncScore({ examTitle, correct, total }) {
+        const u = getCurrentUser();
+        const safeTotal = Math.max(1, Number(total) || 1);
+        const safeCorrect = Math.max(0, Number(correct) || 0);
+        const score = Number(((safeCorrect / safeTotal) * 10).toFixed(2));
+        const now = Date.now();
+        const teacherLabel = u.teacherName || 'Cô Trang';
+        const record = {
+          id: `att_${now}_${Math.random().toString(36).slice(2, 7)}`,
+          timestamp: now,
+          dateTimeStr: formatDateTimeVN(now),
+          fullName: u.fullName || 'Học sinh',
+          className: u.className || 'Chưa nhập',
+          email: u.email || '',
+          teacherName: teacherLabel,
+          examTitle: examTitle || 'Bài luyện tập',
+          correct: safeCorrect,
+          total: safeTotal,
+          correctCount: `${safeCorrect}/${safeTotal} câu`,
+          score,
+          syncStatus: `✅ Đã gửi tới GV ${teacherLabel}`
+        };
+
+        state.attemptHistory = [record].concat(state.attemptHistory || []);
+        saveState();
+
+        const globalList = loadGlobalScores();
+        globalList.unshift(record);
+        saveGlobalScores(globalList);
+
+        // Tự động gửi ngầm dữ liệu JSON tới Google Apps Script Web App URL
+        if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL.startsWith('http')) {
+          try {
+            fetch(GOOGLE_SCRIPT_URL, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                fullName: record.fullName,
+                className: record.className,
+                email: record.email,
+                teacherName: record.teacherName,
+                examTitle: record.examTitle,
+                correctCount: record.correctCount,
+                score: record.score
+              })
+            }).catch(() => {});
+          } catch (e) {
+            // Bỏ qua lỗi mạng nền để không gián đoạn trải nghiệm học sinh
+          }
+        }
+        return record;
+      }
+
+      function getAccountAttemptHistory() {
+        const u = getCurrentUser();
+        const email = u.email;
+        const combined = [].concat(state.attemptHistory || [], loadGlobalScores());
+        const map = new Map();
+        combined.forEach((item) => {
+          if (!item || !item.id) return;
+          if (email && (item.email || '').toLowerCase() !== email) return;
+          if (!map.has(item.id)) map.set(item.id, item);
+        });
+        return Array.from(map.values()).sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
       }
 
       function refreshDailyStreak() {
@@ -1247,11 +1571,11 @@
         if (!container) return;
         const bgMap = {
           success: 'bg-[#EAFBF1] border-[#28C76F] text-[#1E293B]',
-          error: 'bg-[#FFF1F2] border-[#FDA4AF] text-[#1E293B]',
-          info: 'bg-[#EBF4FF] border-[#2B88FF] text-[#1E293B]'
+          error: 'bg-[#FFF1F2] border-[#FB7185] text-[#1E293B]',
+          info: 'bg-[#FFF3EB] border-[#FF7A2F] text-[#1E293B]'
         };
         const toast = document.createElement('div');
-        toast.className = `pointer-events-auto px-4 py-3 rounded-xl border-[1.5px] shadow-[0_8px_20px_rgba(15,23,42,0.1)] text-sm font-bold ${bgMap[kind] || bgMap.info}`;
+        toast.className = `pointer-events-auto px-4 py-3 rounded-xl border-2 shadow-[0_4px_0_#1E293B] text-sm font-bold ${bgMap[kind] || bgMap.info}`;
         toast.textContent = msg;
         container.appendChild(toast);
         setTimeout(() => {
@@ -1342,18 +1666,18 @@
               <h3 class="text-lg font-extrabold text-[#1E293B]">Nạp thêm câu hỏi (.txt / .docx)</h3>
               <p class="text-xs font-semibold text-slate-600 mt-0.5">Phân loại đích: ${escapeHtml(targetLabel)}</p>
             </div>
-            <button type="button" onclick="closeModal()" class="px-2.5 py-1 rounded-lg border border-[#E2E8F0] text-xs font-bold text-slate-700 hover:bg-slate-100">Đóng</button>
+            <button type="button" onclick="closeModal()" class="px-2.5 py-1 rounded-lg border-2 border-[#1E293B] bg-white text-xs font-extrabold text-[#1E293B] hover:bg-slate-100">Đóng</button>
           </div>
-          <div class="p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-xs text-slate-700 space-y-2 mb-4">
+          <div class="p-4 rounded-xl bg-[#F8FAFC] border-2 border-[#1E293B] text-xs text-slate-700 space-y-2 mb-4">
             <p class="font-bold text-[#1E293B]">Định dạng mỗi dòng trong file:</p>
-            <p class="font-mono bg-white p-2.5 rounded-lg border border-[#E2E8F0] break-words">
+            <p class="font-mono bg-white p-2.5 rounded-lg border border-[#CBD5E1] break-words">
               Câu hỏi | Đáp án A | Đáp án B | Đáp án C | Đáp án D | Đáp án đúng
             </p>
             <p>Ví dụ đáp án đúng: <span class="font-mono font-bold">A</span>, <span class="font-mono font-bold">B</span>, <span class="font-mono font-bold">C</span> hoặc <span class="font-mono font-bold">D</span>. Có thể thêm cột thứ 7 làm giải thích (tùy chọn).</p>
           </div>
           <div class="mb-4">
             <label class="block text-xs font-bold text-slate-700 mb-1.5">Chế độ phân loại câu hỏi nạp vào:</label>
-            <select id="import-mode-select" class="w-full px-3 py-2 rounded-xl border border-[#E2E8F0] text-sm font-semibold bg-white text-[#1E293B]">
+            <select id="import-mode-select" class="w-full px-3 py-2 rounded-xl border-2 border-[#1E293B] text-sm font-semibold bg-white text-[#1E293B]">
               <option value="auto" ${!lessonId ? 'selected' : ''}>Tự động phân loại vào 6 bài theo từ khóa</option>
               ${LESSONS.map(
                 (l) => `<option value="${l.id}" ${lessonId === l.id ? 'selected' : ''}>Gán toàn bộ vào ${escapeHtml(l.code)}: ${escapeHtml(l.title)}</option>`
@@ -1361,8 +1685,8 @@
             </select>
           </div>
           <div class="flex flex-wrap items-center justify-end gap-3">
-            <button type="button" onclick="closeModal()" class="study-btn px-4 py-2 bg-white text-sm font-bold text-[#1E293B]">Hủy</button>
-            <button type="button" onclick="triggerFileSelect()" class="study-btn px-4 py-2 bg-[#FF7A2F] hover:bg-[#F0681D] border-[#FF7A2F] text-sm font-extrabold text-white">Chọn file .txt / .docx</button>
+            <button type="button" onclick="closeModal()" class="study-btn px-4 py-2 bg-white text-sm font-extrabold text-[#1E293B]">Hủy</button>
+            <button type="button" onclick="triggerFileSelect()" class="study-btn px-4 py-2 bg-[#FF7A2F] hover:bg-[#F0681D] text-sm font-extrabold text-white">Chọn file .txt / .docx</button>
           </div>
         `);
       }
@@ -1494,9 +1818,9 @@
         document.querySelectorAll('.tab-btn').forEach((btn) => {
           const isActive = btn.dataset.tab === tabName;
           if (isActive) {
-            btn.className = 'tab-btn whitespace-nowrap shrink-0 px-3 py-2 text-xs sm:text-[13px] font-extrabold rounded-xl border border-[#2B88FF] bg-[#2B88FF] text-white shadow-[0_3px_10px_rgba(43,136,255,0.28)] transition-all';
+            btn.className = 'tab-btn whitespace-nowrap shrink-0 px-3 py-1.5 text-xs sm:text-[13px] font-extrabold rounded-xl border-2 border-[#1E293B] bg-[#FF7A2F] text-white shadow-[0_3px_0_#1E293B] transition-all cursor-pointer';
           } else {
-            btn.className = 'tab-btn whitespace-nowrap shrink-0 px-3 py-2 text-xs sm:text-[13px] font-bold rounded-xl border border-transparent text-slate-600 hover:text-[#2B88FF] hover:bg-[#EBF4FF] transition-all';
+            btn.className = 'tab-btn whitespace-nowrap shrink-0 px-3 py-1.5 text-xs sm:text-[13px] font-bold rounded-xl border-2 border-transparent text-white/95 hover:bg-white/15 transition-all cursor-pointer';
           }
         });
         renderCurrentTab();
@@ -1508,6 +1832,7 @@
         else if (currentTab === 'exam') renderExamTab();
         else if (currentTab === 'notebook') renderNotebookTab();
         else if (currentTab === 'mistakes') renderMistakesTab();
+        else if (currentTab === 'history') renderHistoryTab();
       }
 
       function selectLesson(id) {
@@ -1549,6 +1874,34 @@
         startGame(lessonId);
       }
 
+      function saveStudentProfile(e) {
+        e.preventDefault();
+        const nameEl = document.getElementById('hero-student-name');
+        const classEl = document.getElementById('hero-student-class');
+        const name = nameEl ? nameEl.value.trim() : '';
+        const cls = classEl ? classEl.value.trim() : '';
+        if (!name) {
+          showToast('Em hãy nhập tên trước khi vào đấu trường nhé!', 'info');
+          if (nameEl) nameEl.focus();
+          return;
+        }
+        state.studentName = name;
+        state.studentClass = cls;
+        saveState();
+        playSound('win');
+        showToast(`Chào mừng ${name}${cls ? ' (' + cls + ')' : ''} đến với Đấu trường Văn học!`, 'success');
+        renderKnowledgeTab();
+        const anchor = document.getElementById('knowledge-lessons-anchor');
+        if (anchor) anchor.scrollIntoView({ behavior: 'smooth' });
+      }
+
+      function resetStudentProfilePrompt() {
+        state.studentName = '';
+        state.studentClass = '';
+        saveState();
+        renderKnowledgeTab();
+      }
+
       function renderKnowledgeTab() {
         const container = document.getElementById('view-knowledge');
         const lesson = LESSONS.find((l) => l.id === activeLessonId) || LESSONS[0];
@@ -1560,11 +1913,11 @@
           const done = state.masteredLessons.includes(l.id);
           return `
             <button type="button" onclick="selectLesson(${l.id})"
-              style="${active ? 'background-color: #EBF4FF; border-color: #2B88FF;' : ''}"
-              class="text-left p-3.5 rounded-2xl border-[1.5px] ${active ? 'shadow-[0_6px_16px_rgba(43,136,255,0.14)] -translate-y-0.5' : 'bg-white border-[#E2E8F0] shadow-[0_2px_6px_rgba(15,23,42,0.04)] hover:bg-[#F8FAFC] hover:border-[#2B88FF]/50'} transition-all flex flex-col justify-between gap-2">
+              style="${active ? `background-color: ${l.pastel};` : ''}"
+              class="text-left p-3.5 rounded-2xl border-2 border-[#1E293B] ${active ? 'shadow-[0_5px_0_#1E293B] -translate-y-0.5' : 'bg-white shadow-[0_3px_0_#1E293B] hover:bg-[#F8FAFC]'} transition-all flex flex-col justify-between gap-2 cursor-pointer">
               <div class="flex items-center justify-between gap-2">
-                <span class="text-xs font-extrabold ${active ? 'text-[#2B88FF]' : 'text-slate-600'}">${escapeHtml(l.code)}</span>
-                ${done ? '<span class="text-xs font-extrabold text-[#15803D] bg-[#EAFBF1] px-2 py-0.5 rounded-md border border-[#28C76F]/30">Đã thuộc ✓</span>' : '<span class="text-xs font-medium text-slate-500">Chưa xong</span>'}
+                <span class="px-2 py-0.5 rounded-md border border-[#1E293B] text-[11px] font-extrabold text-[#1E293B]" style="background-color: ${l.pastel}">${escapeHtml(l.code)}</span>
+                ${done ? '<span class="text-[11px] font-extrabold text-[#15803D] bg-[#EAFBF1] px-2 py-0.5 rounded-md border border-[#1E293B]">Đã thuộc ✓</span>' : '<span class="text-[11px] font-semibold text-slate-500">Chưa xong</span>'}
               </div>
               <p class="text-sm font-extrabold text-[#1E293B] leading-snug">${escapeHtml(l.shortTitle)}</p>
             </button>
@@ -1592,13 +1945,13 @@
                 <p class="text-[15px] leading-relaxed text-[#1E293B]">${escapeHtml(lesson.core.artistry)}</p>
               </div>
             </div>
-            <div class="study-card p-5 mt-5" style="background-color: #EBF4FF; border-color: #BFDBFE;">
+            <div class="study-card p-5 mt-5" style="background-color: #EBF4FF;">
               <p class="text-xs font-extrabold text-[#2B88FF] mb-3">05. Từ khóa chinh phục điểm trắc nghiệm</p>
               <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
                 ${lesson.core.keywords
                   .map(
                     (kw, idx) => `
-                  <div class="bg-white border border-[#E2E8F0] rounded-xl px-3 py-2 text-xs font-bold text-[#1E293B] shadow-sm">
+                  <div class="bg-white border-2 border-[#1E293B] rounded-xl px-3 py-2 text-xs font-bold text-[#1E293B] shadow-[0_2px_0_#1E293B]">
                     <span class="font-mono text-[#2B88FF] mr-1">${idx + 1}.</span>${escapeHtml(kw)}
                   </div>
                 `
@@ -1620,7 +1973,7 @@
                   .map(
                     (ex, idx) => `
                   <button type="button" onclick="selectExcerpt(${idx})"
-                    class="w-full text-left p-4 line-segment ${idx === activeExcerptIndex ? 'active' : 'bg-white'}">
+                    class="w-full text-left p-4 line-segment ${idx === activeExcerptIndex ? 'active' : 'bg-white'} cursor-pointer">
                     <div class="flex items-center justify-between gap-2 mb-1.5">
                       <span class="text-xs font-extrabold ${idx === activeExcerptIndex ? 'text-[#2B88FF]' : 'text-slate-600'}">${escapeHtml(ex.label)}</span>
                       <span class="text-xs font-bold ${idx === activeExcerptIndex ? 'text-[#2B88FF]' : 'text-[#1E293B]'} whitespace-nowrap">${idx === activeExcerptIndex ? 'Đang xem' : 'Giải mã →'}</span>
@@ -1632,19 +1985,19 @@
                   .join('')}
               </div>
 
-              <div class="lg:col-span-6 study-card p-5 sm:p-6" style="background-color: #F8FAFC; border-color: #E2E8F0;">
+              <div class="lg:col-span-6 study-card p-5 sm:p-6" style="background-color: #F8FAFC;">
                 <p class="text-xs font-extrabold text-[#2B88FF] mb-1">Giải mã ngữ liệu đang chọn</p>
                 <h4 class="text-base font-extrabold text-[#1E293B] mb-4">${escapeHtml(excerpt.label)}</h4>
                 <div class="space-y-4">
-                  <div class="bg-white rounded-xl border border-[#E2E8F0] p-4 shadow-sm">
+                  <div class="bg-white rounded-xl border-2 border-[#1E293B] p-4 shadow-[0_3px_0_#1E293B]">
                     <p class="text-xs font-extrabold text-[#2B88FF] mb-1">Ý nghĩa & Nội dung biểu đạt</p>
                     <p class="text-sm leading-relaxed text-[#1E293B]">${escapeHtml(excerpt.meaning)}</p>
                   </div>
-                  <div class="bg-white rounded-xl border border-[#E2E8F0] p-4 shadow-sm">
+                  <div class="bg-white rounded-xl border-2 border-[#1E293B] p-4 shadow-[0_3px_0_#1E293B]">
                     <p class="text-xs font-extrabold text-[#28C76F] mb-1">Biện pháp tu từ & Tác dụng nghệ thuật</p>
                     <p class="text-sm leading-relaxed text-[#1E293B]">${escapeHtml(excerpt.devices)}</p>
                   </div>
-                  <div class="bg-[#FFF3EB] rounded-xl border border-[#FF7A2F]/35 p-4">
+                  <div class="bg-[#FFF3EB] rounded-xl border-2 border-[#1E293B] p-4 shadow-[0_3px_0_#1E293B]">
                     <p class="text-xs font-extrabold text-[#C2410C] mb-1">Mẹo tránh bẫy trắc nghiệm</p>
                     <p class="text-sm font-semibold leading-relaxed text-[#1E293B]">${escapeHtml(excerpt.trapTip)}</p>
                   </div>
@@ -1659,125 +2012,161 @@
         const examScoreValues = Object.values(state.examBestScores || {}).filter((v) => typeof v === 'number');
         const bestScoreText = examScoreValues.length > 0 ? `${Math.max(...examScoreValues).toFixed(2)} đ` : 'Chưa thi';
         const wrongBankCount = (state.wrongBank || []).length;
-        const masteryPct = Math.round((masteredCount / LESSONS.length) * 100);
+        const coins = state.coins || 0;
+
+        // Hệ thống cấp bậc theo Xu kiến thức thực tế
+        const ranks = [
+          { level: 1, title: 'Học giả Tập sự', min: 0, next: 150, nextTitle: 'Chiến binh Ngữ văn' },
+          { level: 2, title: 'Chiến binh Ngữ văn', min: 150, next: 400, nextTitle: 'Thủ lĩnh Tri thức' },
+          { level: 3, title: 'Thủ lĩnh Tri thức', min: 400, next: 800, nextTitle: 'Quán quân Điểm 10' },
+          { level: 4, title: 'Quán quân Điểm 10', min: 800, next: null, nextTitle: null }
+        ];
+        const currentRank = ranks.slice().reverse().find((r) => coins >= r.min) || ranks[0];
+        const rankPct = currentRank.next
+          ? Math.min(100, Math.round(((coins - currentRank.min) / (currentRank.next - currentRank.min)) * 100))
+          : 100;
+        const coinsToNext = currentRank.next ? Math.max(0, currentRank.next - coins) : 0;
+
+        const u = getCurrentUser();
+        const profileSectionHtml = u.fullName
+          ? `
+            <div class="mt-5 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2 rounded-xl border-2 border-[#1E293B] bg-[#EBF4FF]">
+                <span class="text-xs sm:text-sm font-extrabold text-[#1E293B]">
+                  Xin chào, <span class="text-[#2B88FF]">${escapeHtml(u.fullName)}</span>${u.className ? ` · Lớp ${escapeHtml(u.className)}` : ''} · GV: ${escapeHtml(u.teacherName || 'Cô Trang')}
+                </span>
+                <button type="button" onclick="logoutAccount()" class="text-xs font-bold text-[#FF7A2F] underline underline-offset-2 cursor-pointer">Đổi tài khoản</button>
+              </div>
+              <div class="flex flex-wrap items-center gap-2.5">
+                <button type="button" onclick="switchTab('game')" class="study-btn px-5 py-2.5 bg-[#28C76F] hover:bg-[#20B361] text-white text-sm font-extrabold">
+                  Luyện game 6 bài →
+                </button>
+                <button type="button" onclick="switchTab('exam')" class="study-btn px-4 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-sm font-extrabold">
+                  Thi thử 50 câu
+                </button>
+              </div>
+            </div>
+          `
+          : `
+            <div class="mt-5">
+              <button type="button" onclick="openLoginGate(true)" class="study-btn px-5 py-2.5 bg-[#28C76F] hover:bg-[#20B361] text-white text-sm font-extrabold">
+                Đăng nhập để bắt đầu →
+              </button>
+            </div>
+          `;
 
         const heroHtml = `
-          <section class="mb-8" aria-label="Giới thiệu Đấu trường Văn học">
+          <section class="mb-8" aria-label="Giới thiệu ĐẤU TRƯỜNG VĂN HỌC">
+            <!-- Bố cục chia đôi 2 cột theo ảnh mẫu -->
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch mb-5">
-              <!-- Cột trái: Giới thiệu thương hiệu & CTA -->
-              <div class="lg:col-span-7 rounded-2xl border-2 border-[#1E293B] bg-white shadow-[4px_4px_0px_#CBD5E1] p-6 sm:p-7 flex flex-col justify-between">
-                <div>
-                  <span class="inline-flex items-center px-3 py-1 rounded-lg border-2 border-[#1E293B] bg-[#EBF4FF] text-[#2B88FF] text-xs font-extrabold tracking-wide mb-3">
-                    NGỮ VĂN 10 · TẬP 2 · KẾT NỐI TRI THỨC 2026
-                  </span>
-                  <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1E293B] tracking-tight leading-tight">
-                    Đấu trường <span class="text-[#2B88FF]">Văn học</span>
-                  </h2>
-                  <p class="text-sm sm:text-base font-extrabold text-[#FF7A2F] mt-1.5">
-                    Đổi mới cách học – Nâng tầm tư duy
-                  </p>
-                  <p class="text-sm text-slate-600 leading-relaxed mt-3 max-w-2xl">
-                    Chinh phục trọn vẹn 6 bài học trọng tâm với hệ thống kiến thức cốt lõi, giải mã ngữ liệu chuẩn SGK và kho 300 câu hỏi trắc nghiệm từ 6 bộ đề thi thử.
-                  </p>
-                </div>
-
-                <div class="flex flex-wrap items-center gap-3 mt-6">
-                  <button type="button" onclick="switchTab('game')" class="px-5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-sm font-extrabold shadow-[3px_3px_0px_#1E293B] active:translate-x-[1px] active:translate-y-[1px] transition-all cursor-pointer">
-                    Luyện game 6 bài →
-                  </button>
-                  <button type="button" onclick="switchTab('exam')" class="px-5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-[#EBF4FF] hover:bg-[#DBEAFE] text-[#1E293B] text-sm font-extrabold shadow-[3px_3px_0px_#CBD5E1] active:translate-x-[1px] active:translate-y-[1px] transition-all cursor-pointer">
-                    Vào phòng thi 50 câu
-                  </button>
-                  <button type="button" onclick="document.getElementById('knowledge-lessons-anchor')?.scrollIntoView({ behavior: 'smooth' })" class="px-4 py-2.5 rounded-xl border-2 border-[#1E293B] bg-[#EAFBF1] hover:bg-[#D1F7E0] text-[#15803D] text-sm font-extrabold shadow-[3px_3px_0px_#CBD5E1] active:translate-x-[1px] active:translate-y-[1px] transition-all cursor-pointer">
-                    Học 6 bài ngay ↓
-                  </button>
+              <!-- Cột trái (5 cột): Thẻ giới thiệu với viền trong nét đứt -->
+              <div class="lg:col-span-5 rounded-[24px] border-[2.5px] border-[#1E293B] bg-[#FFF3EB] shadow-[0_6px_0_#1E293B] p-3">
+                <div class="rounded-[18px] border-2 border-dashed border-[#FF7A2F]/50 bg-white/95 p-5 sm:p-6 h-full flex flex-col justify-between">
+                  <div>
+                    <p class="text-[11px] sm:text-xs font-extrabold tracking-widest uppercase text-[#2B88FF]">
+                      NGỮ VĂN 10 · ĐẤU TRƯỜNG KIẾN THỨC
+                    </p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold uppercase text-[#1E293B] leading-[1.08] mt-1.5 hero-title-3d">
+                      ĐẤU TRƯỜNG<br /><span class="text-[#2B88FF]">VĂN HỌC</span>
+                    </h2>
+                    <div class="inline-block px-4 py-1.5 rounded-full border-2 border-[#1E293B] bg-[#28C76F] text-white text-xs sm:text-sm font-extrabold shadow-[0_3px_0_#1E293B] mt-3">
+                      Đổi mới cách học – Nâng tầm tư duy
+                    </div>
+                    <p class="text-sm text-[#1E293B]/85 leading-relaxed mt-3.5">
+                      Mỗi bài học là một chặng chinh phục: đọc văn bản để nắm cốt lõi, giải mã ngữ liệu để tránh bẫy, luyện game 6 bài và thi thử 50 câu.
+                    </p>
+                  </div>
+                  ${profileSectionHtml}
                 </div>
               </div>
 
-              <!-- Cột phải: Minh họa trực quan -->
-              <div class="lg:col-span-5 rounded-2xl border-2 border-[#1E293B] bg-[#EBF4FF] shadow-[4px_4px_0px_#CBD5E1] p-5 sm:p-6 flex flex-col justify-between gap-4">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="px-2.5 py-1 rounded-lg border-2 border-[#1E293B] bg-white text-xs font-extrabold text-[#1E293B]">Đấu trường Tri thức</span>
-                  <div class="flex items-center gap-1.5" aria-hidden="true">
-                    <span class="w-4 h-2.5 rounded-sm border border-[#1E293B] bg-[#FF7A2F]"></span>
-                    <span class="w-4 h-2.5 rounded-sm border border-[#1E293B] bg-[#2B88FF]"></span>
-                    <span class="w-4 h-2.5 rounded-sm border border-[#1E293B] bg-[#28C76F]"></span>
-                  </div>
+              <!-- Cột phải (7 cột): Banner hình ảnh thiết kế riêng -->
+              <div class="lg:col-span-7 rounded-[24px] border-[2.5px] border-[#1E293B] bg-white shadow-[0_6px_0_#1E293B] overflow-hidden relative min-h-[260px] sm:min-h-[340px]">
+                <img
+                  src="/assets/aistudio/dau-truong-van-hoc-anh-dong_9b0d4bde.png"
+                  alt="Banner Đấu trường Văn học – Sách mở, bút máy và nhành hoa trắng dưới nắng"
+                  class="hero-artwork w-full h-full object-cover object-center rounded-2xl block"
+                />
+                <div class="absolute top-3.5 left-3.5 px-3 py-1.5 rounded-xl border-2 border-[#1E293B] bg-white/95 shadow-[0_3px_0_#1E293B] flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#28C76F] border border-[#1E293B]"></span>
+                  <span class="text-xs font-extrabold text-[#1E293B]">6 Chuyên đề · ${ALL_QUESTIONS.length} Câu hỏi</span>
                 </div>
-
-                <div class="flex items-center justify-center py-1" aria-hidden="true">
-                  <svg viewBox="0 0 280 148" class="w-full max-w-[270px] h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <!-- 3 dải năng động FPT phía sau -->
-                    <path d="M36 122L64 34H98L70 122H36Z" fill="#2B88FF" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
-                    <path d="M106 122L136 22H172L142 122H106Z" fill="#FF7A2F" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
-                    <path d="M178 122L204 42H238L212 122H178Z" fill="#28C76F" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
-                    <!-- Trang sách mở trung tâm -->
-                    <path d="M58 64C88 54 118 58 140 70C162 58 192 54 222 64V128C192 118 162 122 140 132C118 122 88 118 58 128V64Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.8" stroke-linejoin="round"/>
-                    <path d="M140 70V132" stroke="#1E293B" stroke-width="2.6" stroke-linecap="round"/>
-                    <path d="M74 82H122M74 96H118M74 110H110" stroke="#2B88FF" stroke-width="3" stroke-linecap="round"/>
-                    <path d="M158 82H206M158 96H200M158 110H194" stroke="#28C76F" stroke-width="3" stroke-linecap="round"/>
-                    <!-- Ngôi sao chinh phục điểm 10 -->
-                    <circle cx="218" cy="40" r="18" fill="#FFF3EB" stroke="#1E293B" stroke-width="2.5"/>
-                    <text x="218" y="45" text-anchor="middle" fill="#FF7A2F" font-family="JetBrains Mono, monospace" font-weight="800" font-size="14">10</text>
-                  </svg>
-                </div>
-
-                <div class="bg-white rounded-xl border-2 border-[#1E293B] p-3.5 shadow-[3px_3px_0px_#CBD5E1]">
-                  <div class="flex items-center justify-between text-xs font-extrabold text-[#1E293B] mb-1.5">
-                    <span>Tiến độ thuộc 6 tác phẩm</span>
-                    <span class="font-mono text-[#15803D] tabular-nums">${masteredCount}/6 (${masteryPct}%)</span>
-                  </div>
-                  <div class="w-full h-3 rounded-full bg-[#EAFBF1] border-2 border-[#1E293B] overflow-hidden">
-                    <div class="h-full bg-[#28C76F] transition-all duration-300" style="width: ${masteryPct}%"></div>
-                  </div>
-                </div>
+                <button type="button" onclick="switchTab('exam')" class="study-btn absolute bottom-3.5 right-3.5 px-4 py-2 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-xs sm:text-sm font-extrabold">
+                  Vào phòng thi 50 câu →
+                </button>
               </div>
             </div>
 
-            <!-- Thanh chỉ số 4 ô bên dưới -->
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
-              <div class="rounded-2xl border-2 border-[#1E293B] bg-[#EBF4FF] shadow-[4px_4px_0px_#CBD5E1] p-4 flex items-center gap-3">
-                <div class="w-11 h-11 rounded-xl border-2 border-[#1E293B] bg-[#2B88FF] text-white flex items-center justify-center shrink-0" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+            <!-- Thanh chỉ số 4 ô bên dưới theo đúng phong cách ảnh mẫu -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-5">
+              <div class="rounded-2xl border-[2.5px] border-[#1E293B] bg-[#FF7A2F] text-white shadow-[0_4px_0_#1E293B] p-4 flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-full border-2 border-[#1E293B] bg-[#FFF3EB] text-[#FF7A2F] flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" stroke="#1E293B" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h5M9.5 14.5h5" stroke="#FFFFFF" stroke-width="2"/></svg>
                 </div>
                 <div class="min-w-0">
-                  <p class="text-xs font-bold text-[#1E293B]/80">Chuyên đề SGK</p>
-                  <p class="text-xl font-mono font-extrabold text-[#1E293B] tabular-nums leading-tight">6 Bài</p>
-                  <p class="text-[11px] font-bold text-[#2B88FF] truncate">${masteredCount}/6 bài đã thuộc</p>
+                  <p class="text-xl sm:text-2xl font-mono font-extrabold tabular-nums leading-tight">${coins}</p>
+                  <p class="text-xs font-bold text-white/95 truncate">Xu kiến thức</p>
                 </div>
               </div>
 
-              <div class="rounded-2xl border-2 border-[#1E293B] bg-[#FFF3EB] shadow-[4px_4px_0px_#CBD5E1] p-4 flex items-center gap-3">
-                <div class="w-11 h-11 rounded-xl border-2 border-[#1E293B] bg-[#FF7A2F] text-white flex items-center justify-center shrink-0" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+              <div class="rounded-2xl border-[2.5px] border-[#1E293B] bg-[#2B88FF] text-white shadow-[0_4px_0_#1E293B] p-4 flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-full border-2 border-[#1E293B] bg-[#EBF4FF] text-[#2B88FF] flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" stroke="#1E293B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c.5 3.5-2 5.5-2 8.5a4 4 0 0 0 8 0c0-3-2-5-2-8.5-2 1.5-3 3.5-4 0Z"/><path d="M8.5 14.5A4.5 4.5 0 0 0 12 22a4.5 4.5 0 0 0 3.5-7.5"/></svg>
                 </div>
                 <div class="min-w-0">
-                  <p class="text-xs font-bold text-[#1E293B]/80">Kho câu hỏi</p>
-                  <p class="text-xl font-mono font-extrabold text-[#1E293B] tabular-nums leading-tight">${ALL_QUESTIONS.length} Câu</p>
-                  <p class="text-[11px] font-bold text-[#C2410C] truncate">${uniqueQuestionCount} câu không trùng</p>
+                  <p class="text-xl sm:text-2xl font-mono font-extrabold tabular-nums leading-tight">${state.streak || 1} ngày</p>
+                  <p class="text-xs font-bold text-white/95 truncate">Chuỗi ngày học</p>
                 </div>
               </div>
 
-              <div class="rounded-2xl border-2 border-[#1E293B] bg-[#EAFBF1] shadow-[4px_4px_0px_#CBD5E1] p-4 flex items-center gap-3">
-                <div class="w-11 h-11 rounded-xl border-2 border-[#1E293B] bg-[#28C76F] text-white flex items-center justify-center shrink-0" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              <div class="rounded-2xl border-[2.5px] border-[#1E293B] bg-[#28C76F] text-white shadow-[0_4px_0_#1E293B] p-4 flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-full border-2 border-[#1E293B] bg-[#EAFBF1] text-[#28C76F] flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><polyline points="10 11 12 13 16 9"/></svg>
                 </div>
                 <div class="min-w-0">
-                  <p class="text-xs font-bold text-[#1E293B]/80">Đã chinh phục</p>
-                  <p class="text-xl font-mono font-extrabold text-[#1E293B] tabular-nums leading-tight">${solvedCount}</p>
-                  <p class="text-[11px] font-bold text-[#15803D] truncate">Câu trả lời đúng</p>
+                  <p class="text-xl sm:text-2xl font-mono font-extrabold tabular-nums leading-tight">${solvedCount}<span class="text-sm opacity-90">/${uniqueQuestionCount}</span></p>
+                  <p class="text-xs font-bold text-white/95 truncate">Câu đã chinh phục</p>
                 </div>
               </div>
 
-              <div class="rounded-2xl border-2 border-[#1E293B] bg-white shadow-[4px_4px_0px_#CBD5E1] p-4 flex items-center gap-3">
-                <div class="w-11 h-11 rounded-xl border-2 border-[#1E293B] bg-[#1E293B] text-white flex items-center justify-center shrink-0" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF7A2F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              <button type="button" onclick="switchTab('mistakes')" class="text-left rounded-2xl border-[2.5px] border-[#1E293B] bg-white hover:bg-[#FFF3EB] text-[#1E293B] shadow-[0_4px_0_#1E293B] p-4 flex items-center gap-3.5 transition-colors cursor-pointer">
+                <div class="w-11 h-11 rounded-full border-2 border-[#1E293B] bg-[#FFF3EB] text-[#FF7A2F] flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
                 </div>
                 <div class="min-w-0">
-                  <p class="text-xs font-bold text-[#1E293B]/80">Điểm thi cao nhất</p>
-                  <p class="text-xl font-mono font-extrabold text-[#1E293B] tabular-nums leading-tight">${bestScoreText}</p>
-                  <p class="text-[11px] font-bold text-slate-600 truncate">${wrongBankCount} câu cần ôn lại</p>
+                  <p class="text-xl sm:text-2xl font-mono font-extrabold tabular-nums leading-tight">${wrongBankCount}</p>
+                  <p class="text-xs font-extrabold text-[#FF7A2F] truncate">Câu cần ôn lại →</p>
                 </div>
+              </button>
+            </div>
+
+            <!-- Thanh Danh hiệu & Cấp bậc theo ảnh mẫu -->
+            <div class="rounded-2xl border-[2.5px] border-[#1E293B] bg-white shadow-[0_4px_0_#1E293B] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center gap-4">
+              <div class="w-14 h-14 rounded-full border-2 border-[#1E293B] bg-gradient-to-br from-[#FFF3EB] via-[#FF7A2F] to-[#E05A12] text-white flex flex-col items-center justify-center shrink-0 shadow-[0_2px_0_#1E293B]">
+                <span class="text-[9px] font-extrabold uppercase tracking-wider leading-none">CẤP</span>
+                <span class="text-xl font-mono font-extrabold leading-tight">${currentRank.level}</span>
+              </div>
+              <div class="flex-1 min-w-0">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                  <div>
+                    <p class="text-[11px] font-extrabold tracking-wider uppercase text-slate-500">DANH HIỆU</p>
+                    <h3 class="text-base sm:text-lg font-extrabold text-[#1E293B]">${escapeHtml(currentRank.title)}</h3>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="px-2.5 py-1 rounded-lg border-2 border-[#1E293B] bg-[#EBF4FF] text-xs font-extrabold text-[#2B88FF] tabular-nums">
+                      Thuộc: ${masteredCount}/6 bài
+                    </span>
+                    <span class="px-2.5 py-1 rounded-lg border-2 border-[#1E293B] bg-[#EAFBF1] text-xs font-extrabold text-[#15803D] tabular-nums">
+                      Điểm cao nhất: ${bestScoreText}
+                    </span>
+                  </div>
+                </div>
+                <div class="w-full h-3.5 rounded-full bg-[#F8FAFC] border-2 border-[#1E293B] overflow-hidden mt-2">
+                  <div class="h-full rounded-full transition-all duration-300" style="width: ${Math.max(4, rankPct)}%; background: linear-gradient(90deg, #FF7A2F 0%, #2B88FF 55%, #28C76F 100%);"></div>
+                </div>
+                <p class="text-xs font-semibold text-slate-600 mt-1.5">
+                  ${currentRank.next ? `Còn <span class="font-mono font-bold text-[#1E293B]">${coinsToNext}</span> xu để lên cấp ${currentRank.level + 1} “${escapeHtml(currentRank.nextTitle)}”` : 'Chúc mừng! Bạn đã đạt cấp độ cao nhất của Đấu trường Văn học!'}
+                </p>
               </div>
             </div>
           </section>
@@ -1788,10 +2177,10 @@
 
           <div id="knowledge-lessons-anchor" class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5">
             <div>
-              <p class="text-xs font-bold text-[#2B88FF]">Đấu trường Văn học · Chuẩn SGK Ngữ văn 10 Tập 2 · KNTT 2026</p>
+              <p class="text-xs font-extrabold text-[#2B88FF]">Đấu trường Văn học · Chuẩn SGK Ngữ văn 10 Tập 2 · KNTT 2026</p>
               <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1E293B] tracking-tight">Kiến thức cốt lõi & Giải mã văn bản</h2>
             </div>
-            <div class="px-3.5 py-1.5 rounded-xl bg-[#EAFBF1] border border-[#28C76F]/35 text-sm font-bold text-[#15803D] tabular-nums self-start sm:self-auto">
+            <div class="px-3.5 py-1.5 rounded-xl bg-[#EAFBF1] border-2 border-[#1E293B] shadow-[0_2px_0_#1E293B] text-sm font-bold text-[#15803D] tabular-nums self-start sm:self-auto">
               Đã thuộc: <span class="font-mono text-base font-extrabold">${masteredCount}/6</span> bài
             </div>
           </div>
@@ -1800,31 +2189,31 @@
             ${selectorHtml}
           </div>
 
-          <div class="study-card p-5 sm:p-6 mb-6" style="background-color: #EBF4FF; border-color: #BFDBFE;">
+          <div class="study-card p-5 sm:p-6 mb-6" style="background-color: #EBF4FF;">
             <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
               <div>
-                <span class="inline-block px-2.5 py-0.5 rounded-md bg-white border border-[#2B88FF]/30 text-xs font-extrabold text-[#2B88FF] mb-1.5">${escapeHtml(lesson.code)} · ${escapeHtml(lesson.author)}</span>
+                <span class="inline-block px-2.5 py-0.5 rounded-md bg-white border-2 border-[#1E293B] text-xs font-extrabold text-[#2B88FF] mb-1.5">${escapeHtml(lesson.code)} · ${escapeHtml(lesson.author)}</span>
                 <h3 class="text-xl sm:text-2xl font-extrabold text-[#1E293B] mt-0.5">${escapeHtml(lesson.title)}</h3>
               </div>
               <div class="flex flex-wrap items-center gap-2.5">
                 <button type="button" onclick="toggleMastered(${lesson.id})"
-                  class="study-btn px-4 py-2 text-xs sm:text-sm font-extrabold ${isMastered ? 'bg-[#28C76F] border-[#28C76F] text-white' : 'bg-white border-[#E2E8F0] text-[#1E293B] hover:border-[#28C76F]'} whitespace-nowrap">
+                  class="study-btn px-4 py-2 text-xs sm:text-sm font-extrabold ${isMastered ? 'bg-[#28C76F] text-white' : 'bg-white text-[#1E293B] hover:bg-[#EAFBF1]'} whitespace-nowrap">
                   ${isMastered ? 'Đã thuộc bài ✓' : 'Đánh dấu đã thuộc bài'}
                 </button>
                 <button type="button" onclick="startLessonGameFromKnowledge(${lesson.id})"
-                  class="study-btn px-4 py-2 text-xs sm:text-sm font-extrabold bg-[#FF7A2F] hover:bg-[#F0681D] border-[#FF7A2F] text-white shadow-[0_4px_12px_rgba(255,122,47,0.25)] whitespace-nowrap">
+                  class="study-btn px-4 py-2 text-xs sm:text-sm font-extrabold bg-[#FF7A2F] hover:bg-[#F0681D] text-white whitespace-nowrap">
                   Luyện game bài này →
                 </button>
               </div>
             </div>
 
-            <div class="flex items-center gap-2 mt-5 pt-4 border-t border-[#2B88FF]/20 overflow-x-auto">
+            <div class="flex items-center gap-2 mt-5 pt-4 border-t-2 border-[#1E293B]/15 overflow-x-auto">
               <button type="button" onclick="switchKnowledgeSubTab('core')"
-                class="whitespace-nowrap px-4 py-2 rounded-xl border text-xs sm:text-sm font-extrabold transition-all ${activeSubTab === 'core' ? 'bg-[#2B88FF] border-[#2B88FF] text-white shadow-[0_3px_10px_rgba(43,136,255,0.25)]' : 'bg-white border-[#E2E8F0] text-[#1E293B] hover:border-[#2B88FF]/50'}">
+                class="whitespace-nowrap px-4 py-2 rounded-xl border-2 border-[#1E293B] text-xs sm:text-sm font-extrabold transition-all cursor-pointer ${activeSubTab === 'core' ? 'bg-[#2B88FF] text-white shadow-[0_3px_0_#1E293B]' : 'bg-white text-[#1E293B] hover:bg-[#F8FAFC]'}">
                 A. Kiến thức cốt lõi
               </button>
               <button type="button" onclick="switchKnowledgeSubTab('decode')"
-                class="whitespace-nowrap px-4 py-2 rounded-xl border text-xs sm:text-sm font-extrabold transition-all ${activeSubTab === 'decode' ? 'bg-[#2B88FF] border-[#2B88FF] text-white shadow-[0_3px_10px_rgba(43,136,255,0.25)]' : 'bg-white border-[#E2E8F0] text-[#1E293B] hover:border-[#2B88FF]/50'}">
+                class="whitespace-nowrap px-4 py-2 rounded-xl border-2 border-[#1E293B] text-xs sm:text-sm font-extrabold transition-all cursor-pointer ${activeSubTab === 'decode' ? 'bg-[#2B88FF] text-white shadow-[0_3px_0_#1E293B]' : 'bg-white text-[#1E293B] hover:bg-[#F8FAFC]'}">
                 B. Đọc văn bản & Giải mã ngữ liệu
               </button>
             </div>
@@ -1916,6 +2305,14 @@
         if (!gameSession) return;
         if (gameSession.hp <= 0 || gameSession.index >= gameSession.questions.length - 1) {
           gameSession.finished = true;
+          if (!gameSession.recorded) {
+            gameSession.recorded = true;
+            recordAndSyncScore({
+              examTitle: gameSession.title,
+              correct: gameSession.correctCount,
+              total: gameSession.questions.length
+            });
+          }
           if (gameSession.hp > 0 && gameSession.correctCount > 0) {
             playSound('win');
             launchFireworks();
@@ -1945,7 +2342,7 @@
               <div class="study-card study-card-interactive p-5 flex flex-col justify-between gap-4">
                 <div>
                   <div class="flex items-center justify-between gap-2 mb-3">
-                    <span class="px-2.5 py-1 rounded-lg border text-xs font-extrabold text-[#1E293B]" style="background-color: ${l.pastel}; border-color: ${l.accent}45">${escapeHtml(l.code)}</span>
+                    <span class="px-2.5 py-1 rounded-lg border-2 border-[#1E293B] text-xs font-extrabold text-[#1E293B]" style="background-color: ${l.pastel}">${escapeHtml(l.code)}</span>
                     <span class="text-xs font-mono font-bold text-[#2B88FF] tabular-nums">${qs.length} câu hỏi</span>
                   </div>
                   <h3 class="text-lg font-extrabold text-[#1E293B] leading-snug">${escapeHtml(l.title)}</h3>
@@ -1957,16 +2354,16 @@
                     <span>Tiến độ chinh phục</span>
                     <span class="${pct === 100 ? 'text-[#15803D]' : 'text-[#1E293B]'}">${solved}/${qs.length} (${pct}%)</span>
                   </div>
-                  <div class="w-full h-2.5 rounded-full bg-[#F8FAFC] border border-[#E2E8F0] overflow-hidden">
+                  <div class="w-full h-3 rounded-full bg-[#F8FAFC] border-2 border-[#1E293B] overflow-hidden">
                     <div class="h-full rounded-full transition-all duration-300" style="width: ${pct}%; background-color: ${pct === 100 ? '#28C76F' : '#FF7A2F'}"></div>
                   </div>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-2 pt-1">
-                  <button type="button" onclick="startGame(${l.id})" class="study-btn flex-1 px-3 py-2 bg-[#FF7A2F] hover:bg-[#F0681D] border-[#FF7A2F] text-white text-xs font-extrabold shadow-[0_3px_10px_rgba(255,122,47,0.22)] whitespace-nowrap">
+                  <button type="button" onclick="startGame(${l.id})" class="study-btn flex-1 px-3 py-2 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-xs font-extrabold whitespace-nowrap">
                     Chơi ngay (15 câu)
                   </button>
-                  <button type="button" onclick="openImportModal(${l.id})" class="study-btn px-3 py-2 bg-white hover:bg-[#EBF4FF] border-[#E2E8F0] hover:border-[#2B88FF]/40 text-[#1E293B] text-xs font-bold whitespace-nowrap">
+                  <button type="button" onclick="openImportModal(${l.id})" class="study-btn px-3 py-2 bg-white hover:bg-[#EBF4FF] text-[#1E293B] text-xs font-bold whitespace-nowrap">
                     Nạp thêm (.txt/.docx)
                   </button>
                 </div>
@@ -1977,10 +2374,10 @@
           container.innerHTML = `
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
               <div>
-                <p class="text-xs font-bold text-[#2B88FF]">Chế độ trò chơi trắc nghiệm · Thanh máu HP xanh lá · Chuỗi Combo cam bứt phá</p>
+                <p class="text-xs font-extrabold text-[#2B88FF]">Chế độ trò chơi trắc nghiệm · Thanh máu HP xanh lá · Chuỗi Combo cam bứt phá</p>
                 <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1E293B] tracking-tight">Luyện game 6 bài trọng tâm</h2>
               </div>
-              <button type="button" onclick="openImportModal(null)" class="study-btn px-4 py-2 bg-[#EBF4FF] hover:bg-[#DBEAFE] border-[#2B88FF]/35 text-xs sm:text-sm font-extrabold text-[#2B88FF] whitespace-nowrap self-start sm:self-auto">
+              <button type="button" onclick="openImportModal(null)" class="study-btn px-4 py-2 bg-[#EBF4FF] hover:bg-[#DBEAFE] text-xs sm:text-sm font-extrabold text-[#2B88FF] whitespace-nowrap self-start sm:self-auto">
                 + Nạp thêm câu hỏi (.txt/.docx)
               </button>
             </div>
@@ -1996,8 +2393,8 @@
           const acc = totalAnswered > 0 ? Math.round((gameSession.correctCount / totalAnswered) * 100) : 0;
           const won = gameSession.hp > 0;
           container.innerHTML = `
-            <div class="max-w-2xl mx-auto study-card p-6 sm:p-8 text-center" style="background-color: ${won ? '#EAFBF1' : '#FFF1F2'}; border-color: ${won ? '#28C76F' : '#FDA4AF'}">
-              <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl border ${won ? 'border-[#28C76F]' : 'border-[#FDA4AF]'} bg-white shadow-sm mb-4">
+            <div class="max-w-2xl mx-auto study-card p-6 sm:p-8 text-center" style="background-color: ${won ? '#EAFBF1' : '#FFF1F2'}">
+              <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl border-2 border-[#1E293B] bg-white shadow-[0_3px_0_#1E293B] mb-4">
                 <span class="text-3xl font-extrabold ${won ? 'text-[#28C76F]' : 'text-rose-600'}">${won ? '★' : '!'}</span>
               </div>
               <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1E293B] mb-2">
@@ -2006,28 +2403,28 @@
               <p class="text-sm font-semibold text-slate-700 mb-6">${escapeHtml(gameSession.title)}</p>
 
               <div class="grid grid-cols-3 gap-3 mb-6">
-                <div class="bg-white rounded-xl border border-[#E2E8F0] p-3 shadow-sm">
+                <div class="bg-white rounded-xl border-2 border-[#1E293B] p-3 shadow-[0_3px_0_#1E293B]">
                   <p class="text-xs font-bold text-slate-500">Số câu đúng</p>
                   <p class="text-xl font-mono font-extrabold text-[#28C76F] tabular-nums mt-1">${gameSession.correctCount}/${totalAnswered}</p>
                 </div>
-                <div class="bg-white rounded-xl border border-[#E2E8F0] p-3 shadow-sm">
+                <div class="bg-white rounded-xl border-2 border-[#1E293B] p-3 shadow-[0_3px_0_#1E293B]">
                   <p class="text-xs font-bold text-slate-500">Combo tối đa</p>
                   <p class="text-xl font-mono font-extrabold text-[#FF7A2F] tabular-nums mt-1">x${gameSession.maxCombo}</p>
                 </div>
-                <div class="bg-white rounded-xl border border-[#E2E8F0] p-3 shadow-sm">
+                <div class="bg-white rounded-xl border-2 border-[#1E293B] p-3 shadow-[0_3px_0_#1E293B]">
                   <p class="text-xs font-bold text-slate-500">Xu nhận được</p>
                   <p class="text-xl font-mono font-extrabold text-[#15803D] tabular-nums mt-1">+${gameSession.earnedCoins}</p>
                 </div>
               </div>
 
               <div class="flex flex-wrap items-center justify-center gap-3">
-                <button type="button" onclick="exitGameSession()" class="study-btn px-5 py-2.5 bg-white border-[#E2E8F0] text-[#1E293B] text-sm font-extrabold">
+                <button type="button" onclick="exitGameSession()" class="study-btn px-5 py-2.5 bg-white text-[#1E293B] text-sm font-extrabold">
                   Về danh sách 6 bài
                 </button>
                 ${
                   gameSession.mode === 'lesson'
-                    ? `<button type="button" onclick="startGame(${gameSession.lessonId})" class="study-btn px-5 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] border-[#FF7A2F] text-white text-sm font-extrabold shadow-[0_4px_12px_rgba(255,122,47,0.25)]">Chơi lại màn mới</button>`
-                    : `<button type="button" onclick="switchTab('mistakes')" class="study-btn px-5 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] border-[#FF7A2F] text-white text-sm font-extrabold shadow-[0_4px_12px_rgba(255,122,47,0.25)]">Xem kho câu làm sai</button>`
+                    ? `<button type="button" onclick="startGame(${gameSession.lessonId})" class="study-btn px-5 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-sm font-extrabold">Chơi lại màn mới</button>`
+                    : `<button type="button" onclick="switchTab('mistakes')" class="study-btn px-5 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-sm font-extrabold">Xem kho câu làm sai</button>`
                 }
               </div>
             </div>
@@ -2042,7 +2439,7 @@
         const heartsHtml = Array.from({ length: gameSession.maxHp })
           .map((_, idx) => {
             const alive = idx < gameSession.hp;
-            return `<svg width="18" height="18" viewBox="0 0 24 24" fill="${alive ? '#28C76F' : '#E2E8F0'}" stroke="${alive ? '#15803D' : '#94A3B8'}" stroke-width="2" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`;
+            return `<svg width="18" height="18" viewBox="0 0 24 24" fill="${alive ? '#28C76F' : '#E2E8F0'}" stroke="${alive ? '#1E293B' : '#94A3B8'}" stroke-width="2" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`;
           })
           .join('');
 
@@ -2055,17 +2452,17 @@
                 ← Thoát game
               </button>
               <div class="flex flex-wrap items-center gap-2.5">
-                <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[#EAFBF1] border border-[#28C76F]/40">
+                <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-[#EAFBF1] border-2 border-[#1E293B]">
                   <div class="flex items-center gap-1">${heartsHtml}</div>
-                  <div class="w-16 h-2 rounded-full bg-white border border-[#28C76F]/35 overflow-hidden" aria-label="Thanh máu HP">
+                  <div class="w-16 h-2.5 rounded-full bg-white border border-[#1E293B] overflow-hidden" aria-label="Thanh máu HP">
                     <div class="h-full bg-[#28C76F] transition-all duration-300" style="width: ${hpPct}%"></div>
                   </div>
-                  <span class="text-xs font-mono font-bold text-[#15803D] tabular-nums">HP ${gameSession.hp}/${gameSession.maxHp}</span>
+                  <span class="text-xs font-mono font-extrabold text-[#15803D] tabular-nums">HP ${gameSession.hp}/${gameSession.maxHp}</span>
                 </div>
-                <div class="px-3 py-1.5 rounded-xl bg-[#FFF3EB] border border-[#FF7A2F]/40 text-xs font-extrabold text-[#C2410C] tabular-nums">
+                <div class="px-3 py-1.5 rounded-xl bg-[#FFF3EB] border-2 border-[#1E293B] text-xs font-extrabold text-[#C2410C] tabular-nums">
                   Combo: ${gameSession.combo} (x${mult} Xu)
                 </div>
-                <div class="px-3 py-1.5 rounded-xl bg-[#EAFBF1] border border-[#28C76F]/40 text-xs font-mono font-extrabold text-[#15803D] tabular-nums">
+                <div class="px-3 py-1.5 rounded-xl bg-[#EAFBF1] border-2 border-[#1E293B] text-xs font-mono font-extrabold text-[#15803D] tabular-nums">
                   +${gameSession.earnedCoins} Xu
                 </div>
               </div>
@@ -2073,11 +2470,11 @@
 
             <div class="study-card p-5 sm:p-7">
               <div class="flex items-center justify-between gap-2 mb-3">
-                <span class="px-2.5 py-0.5 rounded-lg bg-[#EBF4FF] border border-[#2B88FF]/30 text-xs font-extrabold text-[#2B88FF]">${escapeHtml(lessonInfo ? lessonInfo.code + ': ' + lessonInfo.shortTitle : gameSession.title)}</span>
-                <span class="font-mono text-xs font-bold text-slate-600 tabular-nums">Câu ${gameSession.index + 1}/${gameSession.questions.length}</span>
+                <span class="px-2.5 py-0.5 rounded-lg bg-[#EBF4FF] border-2 border-[#1E293B] text-xs font-extrabold text-[#2B88FF]">${escapeHtml(lessonInfo ? lessonInfo.code + ': ' + lessonInfo.shortTitle : gameSession.title)}</span>
+                <span class="font-mono text-xs font-extrabold text-[#1E293B] tabular-nums">Câu ${gameSession.index + 1}/${gameSession.questions.length}</span>
               </div>
 
-              <div class="w-full h-2.5 rounded-full bg-[#FFF3EB] border border-[#FF7A2F]/25 overflow-hidden mb-5">
+              <div class="w-full h-3 rounded-full bg-[#FFF3EB] border-2 border-[#1E293B] overflow-hidden mb-5">
                 <div class="h-full rounded-full transition-all duration-200" style="width: ${Math.round(((gameSession.index + (gameSession.answered ? 1 : 0)) / gameSession.questions.length) * 100)}%; background-color: #FF7A2F"></div>
               </div>
 
@@ -2087,14 +2484,14 @@
                 ${q.options
                   .map((opt, idx) => {
                     const letter = letters[idx];
-                    let cls = 'bg-white hover:bg-[#EBF4FF]/50 hover:border-[#2B88FF]/50';
+                    let cls = 'bg-white hover:bg-[#EBF4FF]/70';
                     let statusText = '';
                     if (gameSession.answered) {
                       if (letter === q.ans) {
-                        cls = 'bg-[#EAFBF1] border-[#28C76F]';
+                        cls = 'bg-[#EAFBF1]';
                         statusText = 'Đáp án đúng ✓';
                       } else if (letter === gameSession.selectedLetter) {
-                        cls = 'bg-[#FFF1F2] border-[#FDA4AF]';
+                        cls = 'bg-[#FFF1F2]';
                         statusText = 'Bạn chọn ✕';
                       } else {
                         cls = 'bg-[#F8FAFC] opacity-70';
@@ -2104,7 +2501,7 @@
                       <button type="button" ${gameSession.answered ? 'disabled' : ''} onclick="answerGameQuestion('${letter}')"
                         class="study-btn w-full text-left p-4 flex items-start justify-between gap-3 ${cls}">
                         <div class="flex items-start gap-3">
-                          <span class="w-7 h-7 rounded-lg border ${gameSession.answered && letter === q.ans ? 'border-[#28C76F] bg-[#28C76F] text-white' : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#1E293B]'} font-mono text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">${letter}</span>
+                          <span class="w-7 h-7 rounded-lg border-2 border-[#1E293B] ${gameSession.answered && letter === q.ans ? 'bg-[#28C76F] text-white' : 'bg-[#F8FAFC] text-[#1E293B]'} font-mono text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">${letter}</span>
                           <span class="text-sm sm:text-[15px] font-semibold text-[#1E293B] leading-relaxed">${escapeHtml(opt)}</span>
                         </div>
                         ${statusText ? `<span class="text-xs font-extrabold ${letter === q.ans ? 'text-[#15803D]' : 'text-rose-700'} whitespace-nowrap shrink-0 mt-1">${statusText}</span>` : ''}
@@ -2117,7 +2514,7 @@
               ${
                 gameSession.answered
                   ? `
-                <div class="mt-5 p-4 rounded-2xl border ${gameSession.selectedLetter === q.ans ? 'bg-[#EAFBF1] border-[#28C76F]' : 'bg-[#FFF1F2] border-[#FDA4AF]'}">
+                <div class="mt-5 p-4 rounded-2xl border-2 border-[#1E293B] ${gameSession.selectedLetter === q.ans ? 'bg-[#EAFBF1]' : 'bg-[#FFF1F2]'}">
                   <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div>
                       <p class="text-sm font-extrabold ${gameSession.selectedLetter === q.ans ? 'text-[#15803D]' : 'text-rose-800'}">
@@ -2125,7 +2522,7 @@
                       </p>
                       <p class="text-sm text-[#1E293B] mt-1 leading-relaxed">${escapeHtml(q.explain || 'Hãy ghi nhớ kiến thức chuẩn SGK Ngữ văn 10 Tập 2 nhé.')}</p>
                     </div>
-                    <button type="button" onclick="nextGameQuestion()" class="study-btn px-5 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] border-[#FF7A2F] text-white text-sm font-extrabold shadow-[0_3px_10px_rgba(255,122,47,0.22)] whitespace-nowrap shrink-0">
+                    <button type="button" onclick="nextGameQuestion()" class="study-btn px-5 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-sm font-extrabold whitespace-nowrap shrink-0">
                       ${gameSession.hp <= 0 || gameSession.index >= gameSession.questions.length - 1 ? 'Xem tổng kết →' : 'Câu tiếp theo →'}
                     </button>
                   </div>
@@ -2275,8 +2672,8 @@
             ${answeredCount < total ? `Vẫn còn <span class="font-bold text-rose-700">${total - answeredCount} câu chưa chọn đáp án</span>.` : 'Bạn đã hoàn thành đủ tất cả câu hỏi.'}
           </p>
           <div class="flex items-center justify-end gap-3">
-            <button type="button" onclick="closeModal()" class="study-btn px-4 py-2 bg-white text-sm font-bold text-[#1E293B]">Làm tiếp</button>
-            <button type="button" onclick="closeModal(); submitExam(false);" class="study-btn px-4 py-2 bg-[#28C76F] hover:bg-[#20B361] border-[#28C76F] text-sm font-extrabold text-white">Nộp bài & Chấm điểm</button>
+            <button type="button" onclick="closeModal()" class="study-btn px-4 py-2 bg-white text-sm font-extrabold text-[#1E293B]">Làm tiếp</button>
+            <button type="button" onclick="closeModal(); submitExam(false);" class="study-btn px-4 py-2 bg-[#28C76F] hover:bg-[#20B361] text-sm font-extrabold text-white">Nộp bài & Chấm điểm</button>
           </div>
         `);
       }
@@ -2320,6 +2717,12 @@
           state.examBestScores[examSession.examCode] = score10;
           saveState();
         }
+
+        recordAndSyncScore({
+          examTitle: examSession.title,
+          correct,
+          total
+        });
 
         examSession.result = {
           correct,
@@ -2379,18 +2782,18 @@
 
           container.innerHTML = `
             <div class="mb-6">
-              <p class="text-xs font-bold text-[#2B88FF]">Thời gian làm bài: 60 phút · Chấm điểm thang 10 · Tự động lưu câu sai</p>
+              <p class="text-xs font-extrabold text-[#2B88FF]">Thời gian làm bài: 60 phút · Chấm điểm thang 10 · Tự động lưu câu sai</p>
               <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1E293B] tracking-tight">Phòng thi thử (50 câu)</h2>
             </div>
 
-            <div class="study-card p-6 mb-6 bg-[#FFF3EB] border-[#FF7A2F]/35">
+            <div class="study-card p-6 mb-6 bg-[#FFF3EB]">
               <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>
-                  <p class="text-xs font-extrabold text-[#C2410C]">Đề xuất ôn tập thông minh</p>
+                  <span class="inline-block px-2.5 py-0.5 rounded-md border border-[#1E293B] bg-white text-xs font-extrabold text-[#C2410C] mb-1">Đề xuất ôn tập thông minh</span>
                   <h3 class="text-xl font-extrabold text-[#1E293B] mt-0.5">Tạo đề ngẫu nhiên 50 câu chuẩn cấu trúc</h3>
                   <p class="text-sm text-slate-700 mt-1">Thuật toán lấy ngẫu nhiên phủ đều cả 6 bài học (mỗi bài 8–9 câu, không trùng lặp) giúp bạn đánh giá năng lực toàn diện.</p>
                 </div>
-                <button type="button" onclick="startExam('RANDOM_50')" class="study-btn px-5 py-3 bg-[#FF7A2F] hover:bg-[#F0681D] border-[#FF7A2F] text-white text-sm font-extrabold shadow-[0_4px_14px_rgba(255,122,47,0.28)] whitespace-nowrap shrink-0">
+                <button type="button" onclick="startExam('RANDOM_50')" class="study-btn px-5 py-3 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-sm font-extrabold whitespace-nowrap shrink-0">
                   Tạo đề ngẫu nhiên 50 câu →
                 </button>
               </div>
@@ -2405,7 +2808,7 @@
                   <div class="study-card study-card-interactive p-5 flex flex-col justify-between gap-4">
                     <div>
                       <div class="flex items-center justify-between gap-2 mb-3">
-                        <span class="px-2.5 py-1 rounded-lg border text-xs font-extrabold" style="background-color: ${badge.bg}; border-color: ${badge.border}40; color: ${badge.text}">Mã đề 0${idx + 1}</span>
+                        <span class="px-2.5 py-1 rounded-lg border-2 border-[#1E293B] text-xs font-extrabold" style="background-color: ${badge.bg}; color: ${badge.text}">Mã đề 0${idx + 1}</span>
                         <span class="text-xs font-mono font-bold ${best != null ? 'text-[#28C76F]' : 'text-slate-500'} tabular-nums">
                           ${best != null ? `Cao nhất: ${best.toFixed(2)} đ` : 'Chưa thi'}
                         </span>
@@ -2413,7 +2816,7 @@
                       <h3 class="text-lg font-extrabold text-[#1E293B]">${escapeHtml(ex.name)}</h3>
                       <p class="text-xs font-medium text-slate-600 mt-1">${escapeHtml(ex.desc)}</p>
                     </div>
-                    <button type="button" onclick="startExam('${ex.code}')" class="study-btn w-full px-4 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] border-[#FF7A2F] text-sm font-extrabold text-white shadow-[0_3px_10px_rgba(255,122,47,0.22)]">
+                    <button type="button" onclick="startExam('${ex.code}')" class="study-btn w-full px-4 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] text-sm font-extrabold text-white">
                       Bắt đầu thi (60 phút)
                     </button>
                   </div>
@@ -2441,7 +2844,7 @@
 
           container.innerHTML = `
             <div class="space-y-6">
-              <div class="study-card p-6 sm:p-8 bg-[#EAFBF1] border-[#28C76F]/40">
+              <div class="study-card p-6 sm:p-8 bg-[#EAFBF1]">
                 <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
                   <div>
                     <p class="text-xs font-extrabold text-[#15803D]">Kết quả chấm điểm chi tiết</p>
@@ -2453,41 +2856,41 @@
                   </div>
 
                   <div class="flex items-center gap-4">
-                    <div class="bg-white border-2 border-[#2B88FF] rounded-2xl px-6 py-4 text-center shadow-[0_6px_18px_rgba(43,136,255,0.16)]">
-                      <p class="text-xs font-bold text-[#2B88FF]">Thang điểm 10</p>
+                    <div class="bg-white border-2 border-[#1E293B] rounded-2xl px-6 py-4 text-center shadow-[0_4px_0_#1E293B]">
+                      <p class="text-xs font-extrabold text-[#2B88FF]">Thang điểm 10</p>
                       <p class="text-3xl sm:text-4xl font-mono font-extrabold text-[#1E293B] tabular-nums">${r.score10.toFixed(2)}</p>
                     </div>
                   </div>
                 </div>
 
                 <div class="grid grid-cols-3 gap-3 mt-6">
-                  <div class="bg-white rounded-xl border border-[#28C76F]/40 p-3 text-center shadow-sm">
+                  <div class="bg-white rounded-xl border-2 border-[#1E293B] p-3 text-center shadow-[0_3px_0_#1E293B]">
                     <p class="text-xs font-bold text-[#15803D]">Câu đúng</p>
                     <p class="text-xl font-mono font-extrabold text-[#1E293B] tabular-nums">${r.correct}/${r.total}</p>
                   </div>
-                  <div class="bg-white rounded-xl border border-[#FDA4AF] p-3 text-center shadow-sm">
+                  <div class="bg-white rounded-xl border-2 border-[#1E293B] p-3 text-center shadow-[0_3px_0_#1E293B]">
                     <p class="text-xs font-bold text-rose-700">Câu làm sai</p>
                     <p class="text-xl font-mono font-extrabold text-[#1E293B] tabular-nums">${r.wrong}</p>
                   </div>
-                  <div class="bg-white rounded-xl border border-[#E2E8F0] p-3 text-center shadow-sm">
+                  <div class="bg-white rounded-xl border-2 border-[#1E293B] p-3 text-center shadow-[0_3px_0_#1E293B]">
                     <p class="text-xs font-bold text-slate-500">Bỏ trống</p>
                     <p class="text-xl font-mono font-extrabold text-[#1E293B] tabular-nums">${r.skipped}</p>
                   </div>
                 </div>
 
-                <div class="mt-6 bg-white rounded-2xl border border-[#E2E8F0] p-4 shadow-sm">
+                <div class="mt-6 bg-white rounded-2xl border-2 border-[#1E293B] p-4 shadow-[0_3px_0_#1E293B]">
                   <p class="text-xs font-extrabold text-[#2B88FF] mb-3">Thống kê điểm mạnh / yếu theo 6 chuyên đề</p>
                   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                     ${LESSONS.map((l) => {
                       const stat = r.byLesson[l.id] || { total: 0, correct: 0 };
                       const pct = stat.total > 0 ? Math.round((stat.correct / stat.total) * 100) : 0;
                       return `
-                        <div class="p-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC]">
+                        <div class="p-3 rounded-xl border-2 border-[#1E293B] bg-[#F8FAFC]">
                           <div class="flex items-center justify-between text-xs font-bold mb-1.5">
                             <span class="truncate mr-2 text-[#1E293B]">${escapeHtml(l.code)}: ${escapeHtml(l.shortTitle)}</span>
                             <span class="font-mono tabular-nums shrink-0 text-[#2B88FF]">${stat.correct}/${stat.total}</span>
                           </div>
-                          <div class="w-full h-2 rounded-full bg-white border border-[#E2E8F0] overflow-hidden">
+                          <div class="w-full h-2.5 rounded-full bg-white border border-[#1E293B] overflow-hidden">
                             <div class="h-full rounded-full" style="width: ${pct}%; background-color: ${l.accent}"></div>
                           </div>
                         </div>
@@ -2497,17 +2900,17 @@
                 </div>
 
                 <div class="flex flex-wrap items-center gap-3 mt-6">
-                  <button type="button" onclick="exitExam()" class="study-btn px-4 py-2.5 bg-white border-[#E2E8F0] text-[#1E293B] text-sm font-extrabold">← Quay lại phòng thi</button>
-                  <button type="button" onclick="switchTab('mistakes')" class="study-btn px-4 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] border-[#FF7A2F] text-white text-sm font-extrabold shadow-[0_3px_10px_rgba(255,122,47,0.22)]">Ôn ngay kho câu làm sai</button>
+                  <button type="button" onclick="exitExam()" class="study-btn px-4 py-2.5 bg-white text-[#1E293B] text-sm font-extrabold">← Quay lại phòng thi</button>
+                  <button type="button" onclick="switchTab('mistakes')" class="study-btn px-4 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-sm font-extrabold">Ôn ngay kho câu làm sai</button>
                 </div>
               </div>
 
               <div class="flex flex-wrap items-center justify-between gap-3">
                 <h3 class="text-lg font-extrabold text-[#1E293B]">Chi tiết bài làm</h3>
                 <div class="flex items-center gap-2">
-                  <button type="button" onclick="setExamReviewFilter('all')" class="px-3 py-1.5 rounded-xl border text-xs font-bold ${examSession.reviewFilter === 'all' ? 'bg-[#2B88FF] border-[#2B88FF] text-white' : 'bg-white border-[#E2E8F0] text-[#1E293B]'}">Tất cả (${r.total})</button>
-                  <button type="button" onclick="setExamReviewFilter('wrong')" class="px-3 py-1.5 rounded-xl border text-xs font-bold ${examSession.reviewFilter === 'wrong' ? 'bg-[#FFF1F2] border-[#FDA4AF] text-rose-800' : 'bg-white border-[#E2E8F0] text-[#1E293B]'}">Câu sai (${r.wrong + r.skipped})</button>
-                  <button type="button" onclick="setExamReviewFilter('correct')" class="px-3 py-1.5 rounded-xl border text-xs font-bold ${examSession.reviewFilter === 'correct' ? 'bg-[#EAFBF1] border-[#28C76F] text-[#15803D]' : 'bg-white border-[#E2E8F0] text-[#1E293B]'}">Câu đúng (${r.correct})</button>
+                  <button type="button" onclick="setExamReviewFilter('all')" class="px-3 py-1.5 rounded-xl border-2 border-[#1E293B] text-xs font-extrabold cursor-pointer ${examSession.reviewFilter === 'all' ? 'bg-[#2B88FF] text-white shadow-[0_2px_0_#1E293B]' : 'bg-white text-[#1E293B]'}">Tất cả (${r.total})</button>
+                  <button type="button" onclick="setExamReviewFilter('wrong')" class="px-3 py-1.5 rounded-xl border-2 border-[#1E293B] text-xs font-extrabold cursor-pointer ${examSession.reviewFilter === 'wrong' ? 'bg-[#FFF1F2] text-rose-800 shadow-[0_2px_0_#1E293B]' : 'bg-white text-[#1E293B]'}">Câu sai (${r.wrong + r.skipped})</button>
+                  <button type="button" onclick="setExamReviewFilter('correct')" class="px-3 py-1.5 rounded-xl border-2 border-[#1E293B] text-xs font-extrabold cursor-pointer ${examSession.reviewFilter === 'correct' ? 'bg-[#EAFBF1] text-[#15803D] shadow-[0_2px_0_#1E293B]' : 'bg-white text-[#1E293B]'}">Câu đúng (${r.correct})</button>
                 </div>
               </div>
 
@@ -2520,7 +2923,7 @@
                     <div class="study-card p-5">
                       <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                         <span class="text-xs font-extrabold text-[#2B88FF]">Câu ${idx + 1} · ${escapeHtml(lessonInfo ? lessonInfo.code + ': ' + lessonInfo.shortTitle : '')}</span>
-                        <span class="px-2.5 py-0.5 rounded-lg border text-xs font-extrabold ${isRight ? 'bg-[#EAFBF1] border-[#28C76F] text-[#15803D]' : 'bg-[#FFF1F2] border-[#FDA4AF] text-rose-800'}">
+                        <span class="px-2.5 py-0.5 rounded-lg border-2 border-[#1E293B] text-xs font-extrabold ${isRight ? 'bg-[#EAFBF1] text-[#15803D]' : 'bg-[#FFF1F2] text-rose-800'}">
                           ${isRight ? 'Đúng ✓' : chosen ? `Sai (Chọn ${chosen}, đúng ${q.ans}) ✕` : `Bỏ trống (Đúng ${q.ans})`}
                         </span>
                       </div>
@@ -2529,14 +2932,14 @@
                         ${q.options
                           .map((opt, oIdx) => {
                             const l = letters[oIdx];
-                            let bg = 'bg-[#F8FAFC] border-[#E2E8F0]';
-                            if (l === q.ans) bg = 'bg-[#EAFBF1] border-[#28C76F] font-bold text-[#1E293B]';
-                            else if (l === chosen && !isRight) bg = 'bg-[#FFF1F2] border-[#FDA4AF]';
-                            return `<div class="p-2.5 rounded-xl border ${bg}"><span class="font-mono font-bold mr-1.5">${l}.</span>${escapeHtml(opt)}</div>`;
+                            let bg = 'bg-[#F8FAFC] border-[#CBD5E1]';
+                            if (l === q.ans) bg = 'bg-[#EAFBF1] border-[#1E293B] font-bold text-[#1E293B]';
+                            else if (l === chosen && !isRight) bg = 'bg-[#FFF1F2] border-rose-500';
+                            return `<div class="p-2.5 rounded-xl border-2 ${bg}"><span class="font-mono font-bold mr-1.5">${l}.</span>${escapeHtml(opt)}</div>`;
                           })
                           .join('')}
                       </div>
-                      ${q.explain ? `<p class="text-xs text-[#1E293B] bg-[#FFF3EB] border border-[#FF7A2F]/30 rounded-xl p-3"><strong>Giải thích:</strong> ${escapeHtml(q.explain)}</p>` : ''}
+                      ${q.explain ? `<p class="text-xs text-[#1E293B] bg-[#FFF3EB] border-2 border-[#1E293B] rounded-xl p-3"><strong>Giải thích:</strong> ${escapeHtml(q.explain)}</p>` : ''}
                     </div>
                   `;
                   })
@@ -2558,18 +2961,18 @@
         container.innerHTML = `
           <div class="study-card p-4 mb-5 bg-white flex flex-wrap items-center justify-between gap-3">
             <div class="min-w-0">
-              <p class="text-xs font-bold text-[#2B88FF]">Đang làm bài thi thử · Đấu trường Văn học</p>
+              <p class="text-xs font-extrabold text-[#2B88FF]">Đang làm bài thi thử · Đấu trường Văn học</p>
               <h2 class="text-base sm:text-lg font-extrabold text-[#1E293B] truncate">${escapeHtml(examSession.title)}</h2>
             </div>
             <div class="flex flex-wrap items-center gap-2.5">
-              <div class="px-3.5 py-2 rounded-xl bg-[#FFF3EB] border border-[#FF7A2F]/40 flex items-center gap-2">
+              <div class="px-3.5 py-2 rounded-xl bg-[#FFF3EB] border-2 border-[#1E293B] flex items-center gap-2">
                 <span class="text-xs font-bold text-[#C2410C]">Còn lại:</span>
                 <span id="exam-timer-display" class="font-mono text-base font-extrabold text-[#1E293B] tabular-nums">${formatTimer(examSession.secondsLeft)}</span>
               </div>
-              <button type="button" onclick="askConfirmSubmitExam()" class="study-btn px-4 py-2 bg-[#28C76F] hover:bg-[#20B361] border-[#28C76F] text-sm font-extrabold text-white whitespace-nowrap">
+              <button type="button" onclick="askConfirmSubmitExam()" class="study-btn px-4 py-2 bg-[#28C76F] hover:bg-[#20B361] text-sm font-extrabold text-white whitespace-nowrap">
                 Nộp bài
               </button>
-              <button type="button" onclick="exitExam()" class="study-btn px-3.5 py-2 bg-white border-[#E2E8F0] text-xs font-bold text-rose-700 whitespace-nowrap">
+              <button type="button" onclick="exitExam()" class="study-btn px-3.5 py-2 bg-white text-xs font-extrabold text-rose-700 whitespace-nowrap">
                 Thoát
               </button>
             </div>
@@ -2578,11 +2981,11 @@
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
             <div class="lg:col-span-8 study-card p-5 sm:p-7">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-                <span class="px-2.5 py-1 rounded-lg border text-xs font-extrabold" style="background-color: ${lessonInfo ? lessonInfo.pastel : '#EBF4FF'}; border-color: ${lessonInfo ? lessonInfo.accent : '#2B88FF'}40; color: #1E293B">
+                <span class="px-2.5 py-1 rounded-lg border-2 border-[#1E293B] text-xs font-extrabold text-[#1E293B]" style="background-color: ${lessonInfo ? lessonInfo.pastel : '#EBF4FF'}">
                   Câu ${idx + 1} / ${examSession.questions.length} · ${escapeHtml(lessonInfo ? lessonInfo.code : '')}
                 </span>
                 <button type="button" onclick="toggleExamFlag(${idx})"
-                  class="px-3 py-1 rounded-lg border text-xs font-bold transition-colors ${examSession.flagged[idx] ? 'bg-[#FFF3EB] border-[#FF7A2F] text-[#C2410C]' : 'bg-white border-[#E2E8F0] text-slate-700 hover:bg-slate-50'}">
+                  class="px-3 py-1 rounded-lg border-2 border-[#1E293B] text-xs font-extrabold transition-colors cursor-pointer ${examSession.flagged[idx] ? 'bg-[#FFF3EB] text-[#C2410C]' : 'bg-white text-[#1E293B] hover:bg-slate-50'}">
                   ${examSession.flagged[idx] ? 'Đã đánh dấu xem lại ★' : 'Đánh dấu xem lại ☆'}
                 </button>
               </div>
@@ -2596,8 +2999,8 @@
                     const selected = chosen === l;
                     return `
                       <button type="button" onclick="selectExamOption('${l}')"
-                        class="study-btn w-full text-left p-4 flex items-start gap-3 ${selected ? 'bg-[#EBF4FF] border-[#2B88FF]' : 'bg-white hover:bg-[#F8FAFC] hover:border-[#2B88FF]/40'}">
-                        <span class="w-7 h-7 rounded-lg border ${selected ? 'border-[#2B88FF] bg-[#2B88FF] text-white' : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#1E293B]'} font-mono text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">${l}</span>
+                        class="study-btn w-full text-left p-4 flex items-start gap-3 ${selected ? 'bg-[#EBF4FF]' : 'bg-white hover:bg-[#F8FAFC]'}">
+                        <span class="w-7 h-7 rounded-lg border-2 border-[#1E293B] ${selected ? 'bg-[#2B88FF] text-white' : 'bg-[#F8FAFC] text-[#1E293B]'} font-mono text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">${l}</span>
                         <span class="text-sm sm:text-[15px] font-semibold text-[#1E293B] leading-relaxed">${escapeHtml(opt)}</span>
                       </button>
                     `;
@@ -2605,11 +3008,11 @@
                   .join('')}
               </div>
 
-              <div class="flex items-center justify-between gap-3 pt-4 border-t border-[#E2E8F0]">
-                <button type="button" ${idx === 0 ? 'disabled' : ''} onclick="jumpExamQuestion(${idx - 1})" class="study-btn px-4 py-2 bg-white text-sm font-bold text-[#1E293B]">
+              <div class="flex items-center justify-between gap-3 pt-4 border-t-2 border-[#E2E8F0]">
+                <button type="button" ${idx === 0 ? 'disabled' : ''} onclick="jumpExamQuestion(${idx - 1})" class="study-btn px-4 py-2 bg-white text-sm font-extrabold text-[#1E293B]">
                   ← Câu trước
                 </button>
-                <button type="button" ${idx === examSession.questions.length - 1 ? 'disabled' : ''} onclick="jumpExamQuestion(${idx + 1})" class="study-btn px-4 py-2 bg-[#2B88FF] hover:bg-[#1D74E8] border-[#2B88FF] text-white text-sm font-extrabold">
+                <button type="button" ${idx === examSession.questions.length - 1 ? 'disabled' : ''} onclick="jumpExamQuestion(${idx + 1})" class="study-btn px-4 py-2 bg-[#2B88FF] hover:bg-[#1D74E8] text-white text-sm font-extrabold">
                   Câu tiếp →
                 </button>
               </div>
@@ -2618,7 +3021,7 @@
             <div class="lg:col-span-4 study-card p-5">
               <div class="flex items-center justify-between mb-3">
                 <h4 class="text-sm font-extrabold text-[#1E293B]">Bảng điều hướng (${examSession.questions.length} câu)</h4>
-                <span class="font-mono text-xs font-bold text-[#2B88FF] tabular-nums">${answeredCount}/${examSession.questions.length}</span>
+                <span class="font-mono text-xs font-extrabold text-[#2B88FF] tabular-nums">${answeredCount}/${examSession.questions.length}</span>
               </div>
               <div class="grid grid-cols-5 sm:grid-cols-10 lg:grid-cols-5 gap-2">
                 ${examSession.questions
@@ -2626,19 +3029,19 @@
                     const isCurrent = qIdx === idx;
                     const isAnswered = Boolean(examSession.answers[qIdx]);
                     const isFlagged = Boolean(examSession.flagged[qIdx]);
-                    let bg = 'bg-white border-[#E2E8F0] text-slate-700';
-                    if (isFlagged) bg = 'bg-[#FFF3EB] border-[#FF7A2F] text-[#C2410C]';
-                    else if (isAnswered) bg = 'bg-[#EAFBF1] border-[#28C76F] text-[#15803D]';
+                    let bg = 'bg-white border-[#1E293B] text-[#1E293B]';
+                    if (isFlagged) bg = 'bg-[#FFF3EB] border-[#1E293B] text-[#C2410C]';
+                    else if (isAnswered) bg = 'bg-[#EAFBF1] border-[#1E293B] text-[#15803D]';
                     return `
                       <button type="button" onclick="jumpExamQuestion(${qIdx})"
-                        class="h-9 rounded-lg border ${isCurrent ? 'ring-2 ring-[#2B88FF] border-[#2B88FF]' : ''} font-mono text-xs font-extrabold tabular-nums ${bg} hover:opacity-90">
+                        class="h-9 rounded-lg border-2 ${isCurrent ? 'ring-2 ring-[#2B88FF] ring-offset-1' : ''} font-mono text-xs font-extrabold tabular-nums ${bg} hover:opacity-90 cursor-pointer">
                         ${qIdx + 1}
                       </button>
                     `;
                   })
                   .join('')}
               </div>
-              <div class="mt-4 pt-3 border-t border-[#E2E8F0] flex flex-wrap gap-3 text-[11px] font-bold text-slate-600">
+              <div class="mt-4 pt-3 border-t-2 border-[#E2E8F0] flex flex-wrap gap-3 text-[11px] font-bold text-slate-600">
                 <span>■ Trắng: Chưa làm</span>
                 <span class="text-[#15803D]">■ Xanh lá: Đã chọn</span>
                 <span class="text-[#C2410C]">■ Cam: Xem lại</span>
@@ -2749,7 +3152,7 @@
               <h3 class="text-base font-extrabold text-[#1E293B]">${editingNote ? 'Chỉnh sửa ghi chú' : 'Thêm mẹo nhớ bài mới'}</h3>
               <div>
                 <label class="block text-xs font-bold text-slate-700 mb-1">Chuyên đề liên quan</label>
-                <select id="note-lesson-input" class="w-full px-3 py-2 rounded-xl border border-[#E2E8F0] text-sm font-semibold bg-white text-[#1E293B]">
+                <select id="note-lesson-input" class="w-full px-3 py-2 rounded-xl border-2 border-[#1E293B] text-sm font-semibold bg-white text-[#1E293B]">
                   <option value="0" ${editingNote && editingNote.lessonId === 0 ? 'selected' : ''}>Ghi chú chung môn Ngữ văn</option>
                   ${LESSONS.map(
                     (l) => `<option value="${l.id}" ${editingNote && editingNote.lessonId === l.id ? 'selected' : ''}>${escapeHtml(l.code)}: ${escapeHtml(l.shortTitle)}</option>`
@@ -2758,14 +3161,14 @@
               </div>
               <div>
                 <label class="block text-xs font-bold text-slate-700 mb-1">Tiêu đề ngắn gọn</label>
-                <input id="note-title-input" type="text" required value="${editingNote ? escapeHtml(editingNote.title) : ''}" placeholder="Ví dụ: Mẹo nhớ thể loại Cáo" class="w-full px-3 py-2 rounded-xl border border-[#E2E8F0] text-sm font-semibold bg-white text-[#1E293B]" />
+                <input id="note-title-input" type="text" required value="${editingNote ? escapeHtml(editingNote.title) : ''}" placeholder="Ví dụ: Mẹo nhớ thể loại Cáo" class="w-full px-3 py-2 rounded-xl border-2 border-[#1E293B] text-sm font-semibold bg-white text-[#1E293B]" />
               </div>
               <div>
                 <label class="block text-xs font-bold text-slate-700 mb-1">Nội dung ghi chú</label>
-                <textarea id="note-content-input" rows="4" required placeholder="Viết mẹo nhớ nhanh, dẫn chứng hay hoặc lỗi cần tránh..." class="w-full px-3 py-2 rounded-xl border border-[#E2E8F0] text-sm bg-white text-[#1E293B]">${editingNote ? escapeHtml(editingNote.content) : ''}</textarea>
+                <textarea id="note-content-input" rows="4" required placeholder="Viết mẹo nhớ nhanh, dẫn chứng hay hoặc lỗi cần tránh..." class="w-full px-3 py-2 rounded-xl border-2 border-[#1E293B] text-sm bg-white text-[#1E293B]">${editingNote ? escapeHtml(editingNote.content) : ''}</textarea>
               </div>
               <div class="flex items-center gap-2">
-                <button type="submit" class="study-btn flex-1 px-4 py-2.5 bg-[#28C76F] hover:bg-[#20B361] border-[#28C76F] text-sm font-extrabold text-white">
+                <button type="submit" class="study-btn flex-1 px-4 py-2.5 bg-[#28C76F] hover:bg-[#20B361] text-sm font-extrabold text-white">
                   ${editingNote ? 'Cập nhật ghi chú' : 'Lưu vào sổ tay'}
                 </button>
                 ${editingNote ? `<button type="button" onclick="cancelEditNote()" class="study-btn px-3 py-2.5 bg-white text-sm font-bold text-[#1E293B]">Hủy</button>` : ''}
@@ -2774,8 +3177,8 @@
 
             <div class="lg:col-span-8 space-y-4">
               <div class="flex flex-col sm:flex-row gap-3">
-                <input type="text" value="${escapeHtml(noteSearchQuery)}" oninput="noteSearchQuery = this.value; renderNotebookTab();" placeholder="Tìm trong sổ tay..." class="flex-1 px-3.5 py-2 rounded-xl border border-[#E2E8F0] text-sm font-semibold bg-white text-[#1E293B]" />
-                <select onchange="noteFilterLesson = this.value; renderNotebookTab();" class="px-3 py-2 rounded-xl border border-[#E2E8F0] text-sm font-bold bg-white text-[#1E293B]">
+                <input type="text" value="${escapeHtml(noteSearchQuery)}" oninput="noteSearchQuery = this.value; renderNotebookTab();" placeholder="Tìm trong sổ tay..." class="flex-1 px-3.5 py-2 rounded-xl border-2 border-[#1E293B] text-sm font-semibold bg-white text-[#1E293B]" />
+                <select onchange="noteFilterLesson = this.value; renderNotebookTab();" class="px-3 py-2 rounded-xl border-2 border-[#1E293B] text-sm font-bold bg-white text-[#1E293B]">
                   <option value="all" ${noteFilterLesson === 'all' ? 'selected' : ''}>Tất cả chuyên đề</option>
                   <option value="0" ${noteFilterLesson === '0' ? 'selected' : ''}>Ghi chú chung</option>
                   ${LESSONS.map((l) => `<option value="${l.id}" ${String(noteFilterLesson) === String(l.id) ? 'selected' : ''}>${escapeHtml(l.code)}</option>`).join('')}
@@ -2799,13 +3202,13 @@
                             <h4 class="text-base font-extrabold text-[#1E293B] mb-1.5">${escapeHtml(n.title)}</h4>
                             <p class="text-sm text-slate-700 leading-relaxed whitespace-pre-line">${escapeHtml(n.content)}</p>
                           </div>
-                          <div class="flex items-center justify-between pt-2 border-t border-[#E2E8F0] text-xs font-bold">
-                            <button type="button" onclick="togglePinNote('${n.id}')" class="text-[#FF7A2F] hover:underline">
+                          <div class="flex items-center justify-between pt-2 border-t-2 border-[#E2E8F0] text-xs font-extrabold">
+                            <button type="button" onclick="togglePinNote('${n.id}')" class="text-[#FF7A2F] hover:underline cursor-pointer">
                               ${n.pinned ? 'Bỏ ghim ★' : 'Ghim lên đầu ☆'}
                             </button>
                             <div class="flex items-center gap-3">
-                              <button type="button" onclick="editNote('${n.id}')" class="text-[#2B88FF] hover:underline">Sửa</button>
-                              <button type="button" onclick="deleteNote('${n.id}')" class="text-rose-600 hover:underline">Xóa</button>
+                              <button type="button" onclick="editNote('${n.id}')" class="text-[#2B88FF] hover:underline cursor-pointer">Sửa</button>
+                              <button type="button" onclick="deleteNote('${n.id}')" class="text-rose-600 hover:underline cursor-pointer">Xóa</button>
                             </div>
                           </div>
                         </div>
@@ -2837,8 +3240,8 @@
           <h3 class="text-lg font-extrabold text-[#1E293B] mb-2">Xóa toàn bộ kho câu làm sai?</h3>
           <p class="text-sm text-slate-700 mb-5">Thao tác này sẽ dọn sạch ${state.wrongBank.length} câu hỏi hiện có trong kho ôn tập câu sai.</p>
           <div class="flex items-center justify-end gap-3">
-            <button type="button" onclick="closeModal()" class="study-btn px-4 py-2 bg-white text-sm font-bold text-[#1E293B]">Hủy</button>
-            <button type="button" onclick="state.wrongBank = []; saveState(); closeModal(); renderMistakesTab();" class="study-btn px-4 py-2 bg-rose-600 border-rose-600 text-sm font-extrabold text-white">Xác nhận xóa hết</button>
+            <button type="button" onclick="closeModal()" class="study-btn px-4 py-2 bg-white text-sm font-extrabold text-[#1E293B]">Hủy</button>
+            <button type="button" onclick="state.wrongBank = []; saveState(); closeModal(); renderMistakesTab();" class="study-btn px-4 py-2 bg-rose-600 text-sm font-extrabold text-white">Xác nhận xóa hết</button>
           </div>
         `);
       }
@@ -2866,23 +3269,23 @@
         container.innerHTML = `
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
             <div>
-              <p class="text-xs font-bold text-[#2B88FF]">Tổng hợp tự động từ Game & Phòng thi thử · Trả lời đúng khi luyện lại sẽ tự xóa khỏi kho</p>
+              <p class="text-xs font-extrabold text-[#2B88FF]">Tổng hợp tự động từ Game & Phòng thi thử · Trả lời đúng khi luyện lại sẽ tự xóa khỏi kho</p>
               <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1E293B] tracking-tight">Kho câu làm sai (${bank.length} câu)</h2>
             </div>
             <div class="flex flex-wrap items-center gap-2.5">
-              <button type="button" ${filtered.length === 0 ? 'disabled' : ''} onclick="replayAllMistakes()" class="study-btn px-4 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] border-[#FF7A2F] text-sm font-extrabold text-white shadow-[0_3px_10px_rgba(255,122,47,0.22)] whitespace-nowrap">
+              <button type="button" ${filtered.length === 0 ? 'disabled' : ''} onclick="replayAllMistakes()" class="study-btn px-4 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] text-sm font-extrabold text-white whitespace-nowrap">
                 Luyện lại toàn bộ câu sai →
               </button>
               ${
                 bank.length > 0
-                  ? `<button type="button" onclick="clearAllMistakesModal()" class="study-btn px-3.5 py-2.5 bg-white text-xs font-bold text-rose-700 whitespace-nowrap">Xóa tất cả</button>`
+                  ? `<button type="button" onclick="clearAllMistakesModal()" class="study-btn px-3.5 py-2.5 bg-white text-xs font-extrabold text-rose-700 whitespace-nowrap">Xóa tất cả</button>`
                   : ''
               }
             </div>
           </div>
 
           <div class="flex flex-wrap items-center gap-2 mb-5">
-            <button type="button" onclick="mistakeFilterLesson = 'all'; renderMistakesTab();" class="px-3 py-1.5 rounded-xl border text-xs font-bold ${mistakeFilterLesson === 'all' ? 'bg-[#2B88FF] border-[#2B88FF] text-white' : 'bg-white border-[#E2E8F0] text-[#1E293B]'}">
+            <button type="button" onclick="mistakeFilterLesson = 'all'; renderMistakesTab();" class="px-3 py-1.5 rounded-xl border-2 border-[#1E293B] text-xs font-extrabold cursor-pointer ${mistakeFilterLesson === 'all' ? 'bg-[#2B88FF] text-white shadow-[0_2px_0_#1E293B]' : 'bg-white text-[#1E293B]'}">
               Tất cả (${bank.length})
             </button>
             ${LESSONS.map((l) => {
@@ -2890,8 +3293,8 @@
               const isSelected = String(mistakeFilterLesson) === String(l.id);
               return `
                 <button type="button" onclick="mistakeFilterLesson = '${l.id}'; renderMistakesTab();"
-                  style="${isSelected ? `background-color: ${l.pastel}; border-color: ${l.accent}` : ''}"
-                  class="px-3 py-1.5 rounded-xl border text-xs font-bold ${isSelected ? 'text-[#1E293B]' : 'bg-white border-[#E2E8F0] text-[#1E293B] hover:border-[#2B88FF]/40'}">
+                  style="${isSelected ? `background-color: ${l.pastel}` : ''}"
+                  class="px-3 py-1.5 rounded-xl border-2 border-[#1E293B] text-xs font-extrabold cursor-pointer ${isSelected ? 'text-[#1E293B] shadow-[0_2px_0_#1E293B]' : 'bg-white text-[#1E293B] hover:bg-[#F8FAFC]'}">
                   ${escapeHtml(l.code)} (${cnt})
                 </button>
               `;
@@ -2901,10 +3304,10 @@
           ${
             filtered.length === 0
               ? `
-            <div class="study-card p-10 text-center bg-[#EAFBF1] border-[#28C76F]/40">
+            <div class="study-card p-10 text-center bg-[#EAFBF1]">
               <h3 class="text-lg font-extrabold text-[#1E293B] mb-1">Kho câu làm sai đang trống!</h3>
               <p class="text-sm text-slate-700 mb-4">Bạn chưa có câu trả lời sai nào ở mục này. Hãy thử sức ở Game 6 bài hoặc Phòng thi thử 50 câu nhé.</p>
-              <button type="button" onclick="switchTab('game')" class="study-btn px-5 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] border-[#FF7A2F] text-white text-sm font-extrabold shadow-[0_3px_10px_rgba(255,122,47,0.22)]">Chơi game ngay →</button>
+              <button type="button" onclick="switchTab('game')" class="study-btn px-5 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-sm font-extrabold">Chơi game ngay →</button>
             </div>
           `
               : `
@@ -2915,12 +3318,12 @@
                   return `
                   <div class="study-card p-5">
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                      <span class="px-2.5 py-0.5 rounded-lg border text-xs font-extrabold" style="background-color: ${l ? l.pastel : '#EBF4FF'}; border-color: ${l ? l.accent : '#2B88FF'}40; color: #1E293B">
+                      <span class="px-2.5 py-0.5 rounded-lg border-2 border-[#1E293B] text-xs font-extrabold text-[#1E293B]" style="background-color: ${l ? l.pastel : '#EBF4FF'}">
                         ${l ? escapeHtml(l.code + ': ' + l.shortTitle) : 'Tổng hợp'}
                       </span>
                       <div class="flex items-center gap-3">
                         <span class="text-xs font-mono font-bold text-rose-700 tabular-nums">Sai ${w.count || 1} lần</span>
-                        <button type="button" onclick="removeWrongItem(${origIdx})" class="text-xs font-extrabold text-[#15803D] underline underline-offset-2 hover:text-emerald-950">
+                        <button type="button" onclick="removeWrongItem(${origIdx})" class="text-xs font-extrabold text-[#15803D] underline underline-offset-2 hover:text-emerald-950 cursor-pointer">
                           Đã thuộc, xóa khỏi kho ✓
                         </button>
                       </div>
@@ -2932,14 +3335,14 @@
                           const letter = letters[idx];
                           const isAns = letter === w.ans;
                           const isChosen = letter === w.lastChosen;
-                          let cls = 'bg-[#F8FAFC] border-[#E2E8F0]';
-                          if (isAns) cls = 'bg-[#EAFBF1] border-[#28C76F] font-bold';
-                          else if (isChosen) cls = 'bg-[#FFF1F2] border-[#FDA4AF]';
-                          return `<div class="p-2.5 rounded-xl border ${cls}"><span class="font-mono font-bold mr-1.5">${letter}.</span>${escapeHtml(opt)}</div>`;
+                          let cls = 'bg-[#F8FAFC] border-[#CBD5E1]';
+                          if (isAns) cls = 'bg-[#EAFBF1] border-[#1E293B] font-bold';
+                          else if (isChosen) cls = 'bg-[#FFF1F2] border-rose-500';
+                          return `<div class="p-2.5 rounded-xl border-2 ${cls}"><span class="font-mono font-bold mr-1.5">${letter}.</span>${escapeHtml(opt)}</div>`;
                         })
                         .join('')}
                     </div>
-                    ${w.explain ? `<p class="text-xs text-[#1E293B] bg-[#FFF3EB] border border-[#FF7A2F]/30 rounded-xl p-3"><strong>Ghi nhớ:</strong> ${escapeHtml(w.explain)}</p>` : ''}
+                    ${w.explain ? `<p class="text-xs text-[#1E293B] bg-[#FFF3EB] border-2 border-[#1E293B] rounded-xl p-3"><strong>Ghi nhớ:</strong> ${escapeHtml(w.explain)}</p>` : ''}
                   </div>
                 `;
                 })
@@ -2951,15 +3354,291 @@
       }
 
       // =========================================================================
-      // 12. ĐẶT LẠI DỮ LIỆU & KHỞI CHẠY ỨNG DỤNG
+      // 12. TAB 6: LỊCH SỬ LÀM BÀI CÁ NHÂN
+      // =========================================================================
+      function renderHistoryTab() {
+        const container = document.getElementById('view-history');
+        if (!container) return;
+        const u = getCurrentUser();
+        const records = getAccountAttemptHistory();
+        const totalAttempts = records.length;
+        const avgScore = totalAttempts > 0
+          ? records.reduce((sum, r) => sum + (Number(r.score) || 0), 0) / totalAttempts
+          : 0;
+        const bestScore = totalAttempts > 0
+          ? Math.max(...records.map((r) => Number(r.score) || 0))
+          : 0;
+
+        const scoreBadgeClass = (s) => {
+          if (s >= 8.0) return 'bg-[#EAFBF1] text-[#15803D] border-[#28C76F]';
+          if (s >= 6.5) return 'bg-[#EBF4FF] text-[#1D4ED8] border-[#2B88FF]';
+          return 'bg-[#FFF3EB] text-[#C2410C] border-[#FF7A2F]';
+        };
+
+        container.innerHTML = `
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div>
+              <p class="text-xs font-extrabold text-[#2B88FF]">
+                Tài khoản: ${escapeHtml(u.fullName || 'Chưa đăng nhập')}${u.email ? ` (${escapeHtml(u.email)})` : ''}
+              </p>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-[#1E293B] tracking-tight">📜 Lịch sử làm bài</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button type="button" onclick="switchTab('game')" class="study-btn px-4 py-2 bg-[#28C76F] hover:bg-[#20B361] text-white text-xs sm:text-sm font-extrabold">
+                Luyện game 6 bài
+              </button>
+              <button type="button" onclick="switchTab('exam')" class="study-btn px-4 py-2 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-xs sm:text-sm font-extrabold">
+                Vào phòng thi 50 câu →
+              </button>
+            </div>
+          </div>
+
+          <!-- 3 thẻ tóm tắt thành tích cá nhân -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+            <div class="rounded-2xl border-2 border-[#1E293B] bg-[#2B88FF] text-white shadow-[0_4px_0_#1E293B] p-5">
+              <p class="text-xs font-extrabold uppercase tracking-wider text-white/90">1. Tổng số lượt đã làm bài</p>
+              <p class="text-3xl font-mono font-extrabold tabular-nums mt-1.5">${totalAttempts} <span class="text-sm font-sans font-bold">lượt</span></p>
+            </div>
+            <div class="rounded-2xl border-2 border-[#1E293B] bg-[#FF7A2F] text-white shadow-[0_4px_0_#1E293B] p-5">
+              <p class="text-xs font-extrabold uppercase tracking-wider text-white/90">2. Điểm trung bình các lần</p>
+              <p class="text-3xl font-mono font-extrabold tabular-nums mt-1.5">${avgScore.toFixed(1)} <span class="text-sm font-sans font-bold">/ 10</span></p>
+            </div>
+            <div class="rounded-2xl border-2 border-[#1E293B] bg-[#28C76F] text-white shadow-[0_4px_0_#1E293B] p-5">
+              <p class="text-xs font-extrabold uppercase tracking-wider text-white/90">3. Điểm cao nhất từng đạt</p>
+              <p class="text-3xl font-mono font-extrabold tabular-nums mt-1.5">${bestScore.toFixed(1)} <span class="text-sm font-sans font-bold">/ 10</span></p>
+            </div>
+          </div>
+
+          ${
+            records.length === 0
+              ? `
+            <div class="study-card p-10 text-center bg-[#EBF4FF]">
+              <h3 class="text-lg sm:text-xl font-extrabold text-[#1E293B] mb-2">Bạn chưa hoàn thành lượt làm bài nào!</h3>
+              <p class="text-sm text-slate-700 max-w-md mx-auto mb-5">
+                Hãy tham gia luyện game 6 bài hoặc thử sức với đề thi thử 50 câu để ghi nhận kết quả và tự động gửi điểm tới giáo viên nhé.
+              </p>
+              <button type="button" onclick="switchTab('game')" class="study-btn px-6 py-3 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-sm font-extrabold">
+                Bắt đầu luyện tập ngay →
+              </button>
+            </div>
+          `
+              : `
+            <div class="study-card overflow-hidden">
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="bg-[#F8FAFC] border-b-2 border-[#1E293B] text-xs font-extrabold uppercase text-[#1E293B]">
+                      <th class="py-3.5 px-4 whitespace-nowrap">Thời gian hoàn thành</th>
+                      <th class="py-3.5 px-4">Tên chuyên đề / Bài thi</th>
+                      <th class="py-3.5 px-4 whitespace-nowrap">Số câu đúng</th>
+                      <th class="py-3.5 px-4 whitespace-nowrap">Điểm (Thang 10)</th>
+                      <th class="py-3.5 px-4 whitespace-nowrap">Trạng thái đồng bộ</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-[#E2E8F0] text-sm">
+                    ${records
+                      .map((r) => {
+                        const s = Number(r.score) || 0;
+                        return `
+                        <tr class="hover:bg-[#F8FAFC]/80 transition-colors">
+                          <td class="py-3.5 px-4 font-mono text-xs font-bold text-slate-600 whitespace-nowrap">${escapeHtml(r.dateTimeStr || formatDateTimeVN(r.timestamp))}</td>
+                          <td class="py-3.5 px-4 font-extrabold text-[#1E293B]">${escapeHtml(r.examTitle)}</td>
+                          <td class="py-3.5 px-4 font-mono font-bold text-[#1E293B] whitespace-nowrap tabular-nums">${escapeHtml(r.correctCount || `${r.correct}/${r.total} câu`)}</td>
+                          <td class="py-3.5 px-4 whitespace-nowrap">
+                            <span class="inline-block px-3 py-1 rounded-xl border-2 font-mono text-xs font-extrabold tabular-nums ${scoreBadgeClass(s)}">
+                              ${s.toFixed(1)} điểm
+                            </span>
+                          </td>
+                          <td class="py-3.5 px-4 text-xs font-bold text-[#15803D] whitespace-nowrap">${escapeHtml(r.syncStatus || `✅ Đã gửi tới GV ${r.teacherName || 'Cô Trang'}`)}</td>
+                        </tr>
+                      `;
+                      })
+                      .join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          `
+          }
+        `;
+      }
+
+      // =========================================================================
+      // 13. GÓC GIÁO VIÊN (PIN: 2026) & XUẤT EXCEL / CSV
+      // =========================================================================
+      function openTeacherCornerPinModal() {
+        openModal(`
+          <div class="flex items-start justify-between gap-3 mb-4">
+            <div>
+              <p class="text-[11px] font-extrabold uppercase tracking-wider text-[#28C76F]">Khu vực quản lý giáo viên</p>
+              <h3 class="text-lg font-extrabold text-[#1E293B]">Mở khóa Góc Giáo Viên</h3>
+            </div>
+            <button type="button" onclick="closeModal()" class="px-2.5 py-1 rounded-lg border-2 border-[#1E293B] bg-white text-xs font-extrabold text-[#1E293B]">Đóng</button>
+          </div>
+          <form onsubmit="verifyTeacherPin(event)" class="space-y-3">
+            <div>
+              <label for="teacher-pin-input" class="block text-xs font-bold text-slate-700 mb-1.5">Nhập mã PIN giáo viên (mặc định: 2026):</label>
+              <input id="teacher-pin-input" type="password" inputmode="numeric" placeholder="Nhập PIN..." class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] text-sm font-mono font-bold bg-white text-[#1E293B]" />
+            </div>
+            <p id="teacher-pin-error" class="hidden text-xs font-bold text-rose-700"></p>
+            <div class="flex items-center justify-end gap-2.5 pt-1">
+              <button type="button" onclick="closeModal()" class="study-btn px-4 py-2 bg-white text-sm font-extrabold text-[#1E293B]">Hủy</button>
+              <button type="submit" class="study-btn px-4 py-2 bg-[#28C76F] hover:bg-[#20B361] text-white text-sm font-extrabold">Mở bảng điểm →</button>
+            </div>
+          </form>
+        `);
+        setTimeout(() => {
+          const pinInput = document.getElementById('teacher-pin-input');
+          if (pinInput) pinInput.focus();
+        }, 40);
+      }
+
+      function verifyTeacherPin(e) {
+        e.preventDefault();
+        const pinInput = document.getElementById('teacher-pin-input');
+        const errEl = document.getElementById('teacher-pin-error');
+        const val = pinInput ? pinInput.value.trim() : '';
+        if (val !== TEACHER_PIN) {
+          if (errEl) {
+            errEl.textContent = 'Mã PIN không đúng. Vui lòng nhập lại (PIN: 2026).';
+            errEl.classList.remove('hidden');
+          }
+          return;
+        }
+        renderTeacherCornerModal();
+      }
+
+      function renderTeacherCornerModal(filterQuery = '') {
+        const allScores = loadGlobalScores();
+        const q = (filterQuery || '').trim().toLowerCase();
+        const filtered = allScores.filter((r) => {
+          if (!q) return true;
+          return (
+            (r.fullName || '').toLowerCase().includes(q) ||
+            (r.className || '').toLowerCase().includes(q) ||
+            (r.email || '').toLowerCase().includes(q) ||
+            (r.examTitle || '').toLowerCase().includes(q)
+          );
+        });
+        const uniqueStudents = new Set(allScores.map((r) => (r.email || r.fullName || '').toLowerCase())).size;
+        const avgAll = allScores.length > 0
+          ? (allScores.reduce((s, r) => s + (Number(r.score) || 0), 0) / allScores.length).toFixed(2)
+          : '0.00';
+
+        openModal(`
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <p class="text-[11px] font-extrabold uppercase tracking-wider text-[#2B88FF]">Góc Giáo Viên · Tổng hợp trên thiết bị</p>
+              <h3 class="text-xl font-extrabold text-[#1E293B]">Bảng điểm học sinh (${allScores.length} lượt)</h3>
+            </div>
+            <button type="button" onclick="closeModal()" class="px-2.5 py-1 rounded-lg border-2 border-[#1E293B] bg-white text-xs font-extrabold text-[#1E293B]">Đóng</button>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2.5 mb-4">
+            <div class="p-3 rounded-xl border-2 border-[#1E293B] bg-[#EBF4FF]">
+              <p class="text-[11px] font-bold text-[#2B88FF]">Tổng lượt nộp</p>
+              <p class="text-lg font-mono font-extrabold text-[#1E293B]">${allScores.length}</p>
+            </div>
+            <div class="p-3 rounded-xl border-2 border-[#1E293B] bg-[#FFF3EB]">
+              <p class="text-[11px] font-bold text-[#C2410C]">Số học sinh</p>
+              <p class="text-lg font-mono font-extrabold text-[#1E293B]">${uniqueStudents}</p>
+            </div>
+            <div class="p-3 rounded-xl border-2 border-[#1E293B] bg-[#EAFBF1]">
+              <p class="text-[11px] font-bold text-[#15803D]">Điểm TB chung</p>
+              <p class="text-lg font-mono font-extrabold text-[#1E293B]">${avgAll}</p>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-2.5 mb-4">
+            <input type="text" value="${escapeHtml(filterQuery)}" oninput="renderTeacherCornerModal(this.value)" placeholder="Tìm theo tên HS, lớp, email hoặc bài thi..." class="flex-1 px-3 py-2 rounded-xl border-2 border-[#1E293B] text-xs font-semibold bg-white text-[#1E293B]" />
+            <button type="button" ${allScores.length === 0 ? 'disabled' : ''} onclick="exportTeacherScoresCsv()" class="study-btn px-4 py-2 bg-[#28C76F] hover:bg-[#20B361] text-white text-xs font-extrabold whitespace-nowrap">
+              Xuất file Excel / CSV ↓
+            </button>
+          </div>
+
+          ${
+            filtered.length === 0
+              ? `<div class="p-6 rounded-2xl border-2 border-[#1E293B] bg-[#F8FAFC] text-center text-xs font-semibold text-slate-600">Chưa có dữ liệu điểm phù hợp trên thiết bị này.</div>`
+              : `
+            <div class="max-h-72 overflow-y-auto rounded-2xl border-2 border-[#1E293B]">
+              <table class="w-full text-left border-collapse text-xs">
+                <thead class="sticky top-0 bg-[#F8FAFC] border-b-2 border-[#1E293B] font-extrabold text-[#1E293B]">
+                  <tr>
+                    <th class="p-2.5">Học sinh</th>
+                    <th class="p-2.5">Lớp</th>
+                    <th class="p-2.5">Bài thi / Chuyên đề</th>
+                    <th class="p-2.5">Đúng</th>
+                    <th class="p-2.5">Điểm</th>
+                    <th class="p-2.5">Thời gian</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#E2E8F0]">
+                  ${filtered
+                    .map(
+                      (r) => `
+                    <tr class="hover:bg-[#F8FAFC]">
+                      <td class="p-2.5">
+                        <p class="font-extrabold text-[#1E293B]">${escapeHtml(r.fullName)}</p>
+                        <p class="text-[10px] text-slate-500">${escapeHtml(r.email)}</p>
+                      </td>
+                      <td class="p-2.5 font-bold">${escapeHtml(r.className || '-')}</td>
+                      <td class="p-2.5 font-semibold text-[#1E293B]">${escapeHtml(r.examTitle)}</td>
+                      <td class="p-2.5 font-mono font-bold whitespace-nowrap">${escapeHtml(r.correctCount)}</td>
+                      <td class="p-2.5 font-mono font-extrabold text-[#2B88FF] whitespace-nowrap">${Number(r.score || 0).toFixed(1)}</td>
+                      <td class="p-2.5 font-mono text-[10px] text-slate-500 whitespace-nowrap">${escapeHtml(r.dateTimeStr)}</td>
+                    </tr>
+                  `
+                    )
+                    .join('')}
+                </tbody>
+              </table>
+            </div>
+          `
+          }
+        `);
+      }
+
+      function exportTeacherScoresCsv() {
+        const list = loadGlobalScores();
+        if (!list.length) {
+          showToast('Chưa có dữ liệu điểm để xuất file.', 'info');
+          return;
+        }
+        const csvEscape = (v) => `"${String(v == null ? '' : v).replace(/"/g, '""')}"`;
+        const header = ['Thời gian', 'Họ và tên', 'Lớp', 'Gmail', 'Giáo viên', 'Bài thi / Chuyên đề', 'Số câu đúng', 'Điểm (Thang 10)'];
+        const rows = list.map((r) => [
+          r.dateTimeStr || formatDateTimeVN(r.timestamp),
+          r.fullName,
+          r.className,
+          r.email,
+          r.teacherName,
+          r.examTitle,
+          r.correctCount,
+          Number(r.score || 0).toFixed(2)
+        ]);
+        const csvContent = '\uFEFF' + [header, ...rows].map((row) => row.map(csvEscape).join(',')).join('\r\n');
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `bang-diem-dau-truong-van-hoc-${getTodayKey()}.csv`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast('Đã xuất file bảng điểm Excel/CSV thành công!', 'success');
+      }
+
+      // =========================================================================
+      // 14. ĐẶT LẠI DỮ LIỆU & KHỞI CHẠY ỨNG DỤNG
       // =========================================================================
       function confirmResetProgress() {
         openModal(`
           <h3 class="text-lg font-extrabold text-[#1E293B] mb-2">Đặt lại toàn bộ tiến độ học tập?</h3>
           <p class="text-sm text-slate-700 mb-5">Xu kiến thức, chuỗi ngày học, bài đã thuộc, kho câu làm sai, ghi chú cá nhân và câu hỏi nạp thêm sẽ trở về mặc định.</p>
           <div class="flex items-center justify-end gap-3">
-            <button type="button" onclick="closeModal()" class="study-btn px-4 py-2 bg-white text-sm font-bold text-[#1E293B]">Hủy</button>
-            <button type="button" onclick="resetAllProgress()" class="study-btn px-4 py-2 bg-rose-600 border-rose-600 text-sm font-extrabold text-white">Xác nhận đặt lại</button>
+            <button type="button" onclick="closeModal()" class="study-btn px-4 py-2 bg-white text-sm font-extrabold text-[#1E293B]">Hủy</button>
+            <button type="button" onclick="resetAllProgress()" class="study-btn px-4 py-2 bg-rose-600 text-sm font-extrabold text-white">Xác nhận đặt lại</button>
           </div>
         `);
       }
@@ -2972,17 +3651,23 @@
         gameSession = null;
         exitExam();
         saveState();
+        updateNavbarUserBadge();
         closeModal();
         showToast('Đã đặt lại toàn bộ dữ liệu học tập.', 'info');
         switchTab('knowledge');
+        openLoginGate(false);
       }
 
       // Khởi tạo ứng dụng khi tải trang
       (function initApp() {
         refreshDailyStreak();
         updateHeaderStats();
+        updateNavbarUserBadge();
         renderSoundIcon();
         switchTab('knowledge');
+        if (!isLoggedIn()) {
+          openLoginGate(true);
+        }
       })();
     </script>
   </body>
