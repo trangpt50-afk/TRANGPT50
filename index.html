@@ -171,6 +171,9 @@
             <div id="navbar-user-badge" class="hidden items-center gap-2 px-3 py-1 rounded-full bg-white border-2 border-[#1E293B] shadow-[0_2px_0_#1E293B] max-w-full">
               <span class="w-2 h-2 rounded-full bg-[#28C76F] border border-[#1E293B] shrink-0"></span>
               <span id="navbar-user-text" class="text-[11px] sm:text-xs font-extrabold text-[#1E293B] truncate max-w-[260px] sm:max-w-[380px]"></span>
+              <button id="navbar-teacher-btn" type="button" onclick="renderTeacherCornerModal()" class="hidden px-2 py-0.5 rounded-full bg-[#EAFBF1] hover:bg-[#28C76F] text-[#15803D] hover:text-white border border-[#1E293B] text-[10px] sm:text-[11px] font-extrabold transition-colors whitespace-nowrap cursor-pointer">
+                Bảng điểm SV
+              </button>
               <button type="button" onclick="logoutAccount()" class="px-2 py-0.5 rounded-full bg-[#FFF3EB] hover:bg-[#FF7A2F] text-[#C2410C] hover:text-white border border-[#1E293B] text-[10px] sm:text-[11px] font-extrabold transition-colors whitespace-nowrap cursor-pointer">
                 Đăng xuất / Đổi tài khoản
               </button>
@@ -245,54 +248,72 @@
     <div id="login-gate" class="fixed inset-0 z-50 bg-[#DCEEFF]/90 backdrop-blur-sm hidden items-center justify-center p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="login-gate-title">
       <div class="w-full max-w-lg rounded-[26px] border-[2.5px] border-[#1E293B] bg-[#FFF3EB] shadow-[0_8px_0_#1E293B] p-3 my-auto">
         <div class="rounded-[18px] border-2 border-dashed border-[#FF7A2F]/60 bg-white p-5 sm:p-7">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-12 h-11 rounded-xl bg-[#2B88FF] border-2 border-[#1E293B] shadow-[0_3px_0_#1E293B] flex items-center justify-center shrink-0">
-              <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M5 23.5L9.5 8.5H15L10.5 23.5H5Z" fill="#FFFFFF"/>
-                <path d="M13 23.5L17.5 6.5H23L18.5 23.5H13Z" fill="#FF7A2F"/>
-                <path d="M21 23.5L24.5 10.5H29.5L26 23.5H21Z" fill="#28C76F"/>
-              </svg>
+          <div class="flex items-center justify-between gap-3 mb-4">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-11 rounded-xl bg-[#2B88FF] border-2 border-[#1E293B] shadow-[0_3px_0_#1E293B] flex items-center justify-center shrink-0">
+                <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M5 23.5L9.5 8.5H15L10.5 23.5H5Z" fill="#FFFFFF"/>
+                  <path d="M13 23.5L17.5 6.5H23L18.5 23.5H13Z" fill="#FF7A2F"/>
+                  <path d="M21 23.5L24.5 10.5H29.5L26 23.5H21Z" fill="#28C76F"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-[11px] font-extrabold uppercase tracking-widest text-[#2B88FF]">CỔNG ĐĂNG NHẬP BẮT BUỘC</p>
+                <h2 id="login-gate-title" class="text-xl sm:text-2xl font-extrabold uppercase tracking-wide text-[#1E293B]">ĐẤU TRƯỜNG VĂN HỌC</h2>
+              </div>
             </div>
-            <div>
-              <p class="text-[11px] font-extrabold uppercase tracking-widest text-[#2B88FF]">CỔNG ĐĂNG NHẬP HỌC SINH</p>
-              <h2 id="login-gate-title" class="text-xl sm:text-2xl font-extrabold uppercase tracking-wide text-[#1E293B]">ĐẤU TRƯỜNG VĂN HỌC</h2>
-            </div>
+            <span id="login-role-badge" class="px-2.5 py-1 rounded-full border-2 border-[#1E293B] bg-[#EBF4FF] text-[11px] font-extrabold text-[#1E293B] whitespace-nowrap">
+              🎓 Sinh viên
+            </span>
           </div>
 
           <p class="text-xs sm:text-sm text-slate-600 font-medium mb-4 leading-relaxed">
-            Vui lòng nhập đầy đủ thông tin để lưu lịch sử làm bài cá nhân và tự động gửi điểm về cho giáo viên phụ trách.
+            Đăng nhập bằng Email để sử dụng phần mềm. Hệ thống tự động phân quyền <span class="font-bold text-[#1E293B]">👩‍🏫 Giáo viên</span> với email <span class="font-mono font-bold text-[#2B88FF]">@fpt.edu.vn</span> / <span class="font-mono font-bold text-[#2B88FF]">@fpt.</span> và <span class="font-bold text-[#1E293B]">🎓 Sinh viên</span> với các email khác.
           </p>
 
           <form id="login-gate-form" onsubmit="submitLoginGate(event)" class="space-y-3.5" novalidate>
             <div>
               <label for="login-fullname" class="block text-xs font-extrabold text-[#1E293B] mb-1">
-                1. Họ và tên học sinh <span class="text-rose-600">*</span>
+                1. Tên của bạn <span class="text-rose-600">*</span>
               </label>
-              <input id="login-fullname" type="text" required placeholder="Ví dụ: Nguyễn Văn An" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-white text-sm font-semibold text-[#1E293B] placeholder:text-slate-400" />
+              <input id="login-fullname" type="text" required placeholder="Ví dụ: An, Minh Anh hoặc Cô Trang" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-white text-sm font-semibold text-[#1E293B] placeholder:text-slate-400" />
             </div>
 
             <div>
               <label for="login-email" class="block text-xs font-extrabold text-[#1E293B] mb-1">
-                2. Địa chỉ Gmail <span class="text-rose-600">*</span>
+                2. Địa chỉ Email <span class="text-rose-600">*</span>
               </label>
-              <input id="login-email" type="email" required placeholder="Ví dụ: nguyenvanan@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-white text-sm font-semibold text-[#1E293B] placeholder:text-slate-400" />
-              <p class="text-[11px] text-slate-500 mt-1">Chấp nhận mọi đuôi email hợp lệ có dấu @, hệ thống tự động chuyển về chữ thường.</p>
+              <input id="login-email" type="email" required oninput="handleLoginEmailInput()" placeholder="Ví dụ: an@gmail.com hoặc trangpt@fpt.edu.vn" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-white text-sm font-semibold text-[#1E293B] placeholder:text-slate-400" />
+              <p class="text-[11px] text-slate-500 mt-1">Tự động chuyển chữ thường và phân quyền theo đuôi email.</p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <!-- Nhóm dành cho Sinh viên (email thường) -->
+            <div id="login-student-fields" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
-                <label for="login-class" class="block text-xs font-extrabold text-[#1E293B] mb-1">3. Lớp</label>
-                <input id="login-class" type="text" placeholder="Ví dụ: 10A1" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-white text-sm font-semibold text-[#1E293B] placeholder:text-slate-400" />
+                <label for="login-class" class="block text-xs font-extrabold text-[#1E293B] mb-1">
+                  3. Lớp <span class="text-rose-600">*</span>
+                </label>
+                <input id="login-class" type="text" placeholder="Ví dụ: PC2201" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-white text-sm font-semibold text-[#1E293B] placeholder:text-slate-400" />
               </div>
               <div>
-                <label for="login-teacher" class="block text-xs font-extrabold text-[#1E293B] mb-1">4. Tên giáo viên</label>
+                <label for="login-teacher" class="block text-xs font-extrabold text-[#1E293B] mb-1">
+                  4. Tên Giáo viên hướng dẫn <span class="text-rose-600">*</span>
+                </label>
                 <input id="login-teacher" type="text" placeholder="Ví dụ: Cô Trang" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-white text-sm font-semibold text-[#1E293B] placeholder:text-slate-400" />
               </div>
             </div>
 
+            <!-- Nhóm dành cho Giáo viên (@fpt.edu.vn / @fpt.) -->
+            <div id="login-teacher-fields" class="hidden">
+              <label for="login-pin" class="block text-xs font-extrabold text-[#1E293B] mb-1">
+                3. Mã PIN quản trị (2026) <span class="text-rose-600">*</span>
+              </label>
+              <input id="login-pin" type="password" inputmode="numeric" placeholder="Nhập mã PIN quản trị (2026)" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-[#1E293B] bg-[#EAFBF1] text-sm font-mono font-bold text-[#1E293B] placeholder:text-slate-500" />
+            </div>
+
             <p id="login-gate-error" class="hidden text-xs font-extrabold text-rose-700 bg-[#FFF1F2] border-2 border-rose-500 rounded-xl px-3 py-2"></p>
 
-            <button type="submit" class="study-btn w-full py-3 bg-[#28C76F] hover:bg-[#20B361] text-white text-sm sm:text-base font-extrabold uppercase tracking-wide">
+            <button id="login-submit-btn" type="submit" class="study-btn w-full py-3 bg-[#28C76F] hover:bg-[#20B361] text-white text-sm sm:text-base font-extrabold uppercase tracking-wide">
               Vào Đấu Trường Văn Học →
             </button>
           </form>
@@ -1089,6 +1110,7 @@
           user: {
             fullName: '',
             email: '',
+            role: 'student',
             className: '',
             teacherName: ''
           },
@@ -1135,10 +1157,12 @@
             merged.user = {
               fullName: merged.studentName || '',
               email: '',
+              role: 'student',
               className: merged.studentClass || '',
               teacherName: ''
             };
           }
+          if (!merged.user.role) merged.user.role = detectRoleFromEmail(merged.user.email);
           if (!Array.isArray(merged.attemptHistory)) merged.attemptHistory = [];
           return merged;
         } catch (e) {
@@ -1175,11 +1199,20 @@
         }
       }
 
+      function detectRoleFromEmail(email) {
+        const e = (email || '').trim().toLowerCase();
+        if (/@fpt\./i.test(e) || e.endsWith('@fpt.edu.vn')) return 'teacher';
+        return 'student';
+      }
+
       function getCurrentUser() {
         const u = state.user || {};
+        const email = (u.email || '').trim().toLowerCase();
+        const role = u.role || detectRoleFromEmail(email);
         return {
           fullName: (u.fullName || state.studentName || '').trim(),
-          email: (u.email || '').trim().toLowerCase(),
+          email,
+          role,
           className: (u.className || state.studentClass || '').trim(),
           teacherName: (u.teacherName || '').trim()
         };
@@ -1187,26 +1220,62 @@
 
       function isLoggedIn() {
         const u = getCurrentUser();
-        return Boolean(u.fullName && u.email && u.email.includes('@'));
+        if (!u.fullName || !u.email || !u.email.includes('@')) return false;
+        if (u.role === 'student') {
+          return Boolean(u.className && u.teacherName);
+        }
+        return true;
       }
 
       function updateNavbarUserBadge() {
         const badge = document.getElementById('navbar-user-badge');
         const textEl = document.getElementById('navbar-user-text');
+        const teacherBtn = document.getElementById('navbar-teacher-btn');
         if (!badge || !textEl) return;
         if (!isLoggedIn()) {
           badge.classList.add('hidden');
           badge.classList.remove('flex');
+          if (teacherBtn) teacherBtn.classList.add('hidden');
           textEl.textContent = '';
           return;
         }
         const u = getCurrentUser();
-        const parts = [u.fullName];
-        if (u.className) parts.push(`Lớp ${u.className}`);
-        parts.push(`GV: ${u.teacherName || 'Cô Trang'}`);
-        textEl.textContent = parts.join(' · ');
+        if (u.role === 'teacher') {
+          textEl.textContent = `👩‍🏫 GV: ${u.fullName}`;
+          if (teacherBtn) teacherBtn.classList.remove('hidden');
+        } else {
+          textEl.textContent = `🎓 ${u.fullName} · Lớp ${u.className} · GV: ${u.teacherName}`;
+          if (teacherBtn) teacherBtn.classList.add('hidden');
+        }
         badge.classList.remove('hidden');
         badge.classList.add('flex');
+      }
+
+      function handleLoginEmailInput() {
+        const emailEl = document.getElementById('login-email');
+        const roleBadge = document.getElementById('login-role-badge');
+        const studentFields = document.getElementById('login-student-fields');
+        const teacherFields = document.getElementById('login-teacher-fields');
+        const submitBtn = document.getElementById('login-submit-btn');
+        const role = detectRoleFromEmail(emailEl ? emailEl.value : '');
+
+        if (role === 'teacher') {
+          if (roleBadge) {
+            roleBadge.textContent = '👩‍🏫 Giáo viên';
+            roleBadge.className = 'px-2.5 py-1 rounded-full border-2 border-[#1E293B] bg-[#EAFBF1] text-[11px] font-extrabold text-[#15803D] whitespace-nowrap';
+          }
+          if (studentFields) studentFields.classList.add('hidden');
+          if (teacherFields) teacherFields.classList.remove('hidden');
+          if (submitBtn) submitBtn.textContent = 'Mở Quản Lý Bảng Điểm Giáo Viên →';
+        } else {
+          if (roleBadge) {
+            roleBadge.textContent = '🎓 Sinh viên';
+            roleBadge.className = 'px-2.5 py-1 rounded-full border-2 border-[#1E293B] bg-[#EBF4FF] text-[11px] font-extrabold text-[#1E293B] whitespace-nowrap';
+          }
+          if (studentFields) studentFields.classList.remove('hidden');
+          if (teacherFields) teacherFields.classList.add('hidden');
+          if (submitBtn) submitBtn.textContent = 'Vào Đấu Trường Văn Học →';
+        }
       }
 
       function openLoginGate(prefill = true) {
@@ -1217,17 +1286,20 @@
         const emailEl = document.getElementById('login-email');
         const classEl = document.getElementById('login-class');
         const teacherEl = document.getElementById('login-teacher');
+        const pinEl = document.getElementById('login-pin');
         const errEl = document.getElementById('login-gate-error');
         if (prefill) {
           if (nameEl) nameEl.value = u.fullName || '';
           if (emailEl) emailEl.value = u.email || '';
           if (classEl) classEl.value = u.className || '';
           if (teacherEl) teacherEl.value = u.teacherName || '';
+          if (pinEl) pinEl.value = '';
         }
         if (errEl) {
           errEl.textContent = '';
           errEl.classList.add('hidden');
         }
+        handleLoginEmailInput();
         gate.classList.remove('hidden');
         gate.classList.add('flex');
         if (nameEl && !nameEl.value) nameEl.focus();
@@ -1246,19 +1318,34 @@
         const emailEl = document.getElementById('login-email');
         const classEl = document.getElementById('login-class');
         const teacherEl = document.getElementById('login-teacher');
+        const pinEl = document.getElementById('login-pin');
         const errEl = document.getElementById('login-gate-error');
 
         const fullName = nameEl ? nameEl.value.trim() : '';
         const email = emailEl ? emailEl.value.trim().toLowerCase() : '';
-        const className = classEl ? classEl.value.trim() : '';
-        const teacherName = (teacherEl ? teacherEl.value.trim() : '') || 'Cô Trang';
+        const role = detectRoleFromEmail(email);
+        const className = role === 'student' && classEl ? classEl.value.trim() : '';
+        const teacherName = role === 'teacher'
+          ? fullName
+          : (teacherEl ? teacherEl.value.trim() : '');
+        const pinVal = pinEl ? pinEl.value.trim() : '';
 
         const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         let errorMsg = '';
         if (!fullName) {
-          errorMsg = 'Vui lòng nhập Họ và tên học sinh.';
+          errorMsg = 'Vui lòng nhập Tên của bạn (không được để trống).';
         } else if (!email || !email.includes('@') || !emailPattern.test(email)) {
-          errorMsg = 'Vui lòng nhập đúng định dạng địa chỉ Gmail/Email có dấu @ (ví dụ: ten@gmail.com).';
+          errorMsg = 'Vui lòng nhập đúng định dạng Địa chỉ Email hợp lệ có dấu @ (ví dụ: an@gmail.com).';
+        } else if (role === 'teacher') {
+          if (pinVal !== TEACHER_PIN) {
+            errorMsg = 'Mã PIN quản trị chưa chính xác (mặc định: 2026).';
+          }
+        } else {
+          if (!className) {
+            errorMsg = 'Vui lòng nhập Lớp của bạn (ví dụ: PC2201).';
+          } else if (!teacherName) {
+            errorMsg = 'Vui lòng nhập Tên Giáo viên hướng dẫn (ví dụ: Cô Trang).';
+          }
         }
 
         if (errorMsg) {
@@ -1270,23 +1357,30 @@
         }
 
         if (emailEl) emailEl.value = email;
-        state.user = { fullName, email, className, teacherName };
+        state.user = { fullName, email, role, className, teacherName };
         state.studentName = fullName;
         state.studentClass = className;
         saveState();
         updateNavbarUserBadge();
         closeLoginGate();
         playSound('win');
-        showToast(`Chào mừng ${fullName} đã vào ĐẤU TRƯỜNG VĂN HỌC!`, 'success');
         renderCurrentTab();
+
+        if (role === 'teacher') {
+          showToast(`Chào mừng 👩‍🏫 GV ${fullName}! Đang mở bảng điểm sinh viên.`, 'success');
+          renderTeacherCornerModal();
+        } else {
+          showToast(`Chào mừng 🎓 ${fullName} (Lớp ${className}) đã vào ĐẤU TRƯỜNG VĂN HỌC!`, 'success');
+        }
       }
 
       function logoutAccount() {
-        state.user = { fullName: '', email: '', className: '', teacherName: '' };
+        state.user = { fullName: '', email: '', role: 'student', className: '', teacherName: '' };
         state.studentName = '';
         state.studentClass = '';
         saveState();
         updateNavbarUserBadge();
+        closeModal();
         openLoginGate(true);
         showToast('Đã đăng xuất. Vui lòng đăng nhập tài khoản khác để tiếp tục.', 'info');
       }
@@ -1313,7 +1407,7 @@
           id: `att_${now}_${Math.random().toString(36).slice(2, 7)}`,
           timestamp: now,
           dateTimeStr: formatDateTimeVN(now),
-          fullName: u.fullName || 'Học sinh',
+          fullName: u.fullName || 'Sinh viên',
           className: u.className || 'Chưa nhập',
           email: u.email || '',
           teacherName: teacherLabel,
@@ -1350,7 +1444,7 @@
               })
             }).catch(() => {});
           } catch (e) {
-            // Bỏ qua lỗi mạng nền để không gián đoạn trải nghiệm học sinh
+            // Bỏ qua lỗi mạng nền để không gián đoạn trải nghiệm sinh viên
           }
         }
         return record;
@@ -2033,14 +2127,18 @@
             <div class="mt-5 space-y-3">
               <div class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2 rounded-xl border-2 border-[#1E293B] bg-[#EBF4FF]">
                 <span class="text-xs sm:text-sm font-extrabold text-[#1E293B]">
-                  Xin chào, <span class="text-[#2B88FF]">${escapeHtml(u.fullName)}</span>${u.className ? ` · Lớp ${escapeHtml(u.className)}` : ''} · GV: ${escapeHtml(u.teacherName || 'Cô Trang')}
+                  ${u.role === 'teacher'
+                    ? `👩‍🏫 Xin chào GV: <span class="text-[#2B88FF]">${escapeHtml(u.fullName)}</span>`
+                    : `🎓 Xin chào <span class="text-[#2B88FF]">${escapeHtml(u.fullName)}</span>${u.className ? ` · Lớp ${escapeHtml(u.className)}` : ''} · GV: ${escapeHtml(u.teacherName || 'Cô Trang')}`
+                  }
                 </span>
                 <button type="button" onclick="logoutAccount()" class="text-xs font-bold text-[#FF7A2F] underline underline-offset-2 cursor-pointer">Đổi tài khoản</button>
               </div>
               <div class="flex flex-wrap items-center gap-2.5">
-                <button type="button" onclick="switchTab('game')" class="study-btn px-5 py-2.5 bg-[#28C76F] hover:bg-[#20B361] text-white text-sm font-extrabold">
-                  Luyện game 6 bài →
-                </button>
+                ${u.role === 'teacher'
+                  ? `<button type="button" onclick="renderTeacherCornerModal()" class="study-btn px-5 py-2.5 bg-[#28C76F] hover:bg-[#20B361] text-white text-sm font-extrabold">Mở Bảng Điểm Sinh Viên →</button>`
+                  : `<button type="button" onclick="switchTab('game')" class="study-btn px-5 py-2.5 bg-[#28C76F] hover:bg-[#20B361] text-white text-sm font-extrabold">Luyện game 6 bài →</button>`
+                }
                 <button type="button" onclick="switchTab('exam')" class="study-btn px-4 py-2.5 bg-[#FF7A2F] hover:bg-[#F0681D] text-white text-sm font-extrabold">
                   Thi thử 50 câu
                 </button>
@@ -3529,7 +3627,7 @@
           <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
             <div>
               <p class="text-[11px] font-extrabold uppercase tracking-wider text-[#2B88FF]">Góc Giáo Viên · Tổng hợp trên thiết bị</p>
-              <h3 class="text-xl font-extrabold text-[#1E293B]">Bảng điểm học sinh (${allScores.length} lượt)</h3>
+              <h3 class="text-xl font-extrabold text-[#1E293B]">Bảng điểm sinh viên (${allScores.length} lượt)</h3>
             </div>
             <button type="button" onclick="closeModal()" class="px-2.5 py-1 rounded-lg border-2 border-[#1E293B] bg-white text-xs font-extrabold text-[#1E293B]">Đóng</button>
           </div>
@@ -3540,7 +3638,7 @@
               <p class="text-lg font-mono font-extrabold text-[#1E293B]">${allScores.length}</p>
             </div>
             <div class="p-3 rounded-xl border-2 border-[#1E293B] bg-[#FFF3EB]">
-              <p class="text-[11px] font-bold text-[#C2410C]">Số học sinh</p>
+              <p class="text-[11px] font-bold text-[#C2410C]">Số sinh viên</p>
               <p class="text-lg font-mono font-extrabold text-[#1E293B]">${uniqueStudents}</p>
             </div>
             <div class="p-3 rounded-xl border-2 border-[#1E293B] bg-[#EAFBF1]">
@@ -3550,7 +3648,7 @@
           </div>
 
           <div class="flex flex-col sm:flex-row gap-2.5 mb-4">
-            <input type="text" value="${escapeHtml(filterQuery)}" oninput="renderTeacherCornerModal(this.value)" placeholder="Tìm theo tên HS, lớp, email hoặc bài thi..." class="flex-1 px-3 py-2 rounded-xl border-2 border-[#1E293B] text-xs font-semibold bg-white text-[#1E293B]" />
+            <input type="text" value="${escapeHtml(filterQuery)}" oninput="renderTeacherCornerModal(this.value)" placeholder="Tìm theo tên SV, lớp, email hoặc bài thi..." class="flex-1 px-3 py-2 rounded-xl border-2 border-[#1E293B] text-xs font-semibold bg-white text-[#1E293B]" />
             <button type="button" ${allScores.length === 0 ? 'disabled' : ''} onclick="exportTeacherScoresCsv()" class="study-btn px-4 py-2 bg-[#28C76F] hover:bg-[#20B361] text-white text-xs font-extrabold whitespace-nowrap">
               Xuất file Excel / CSV ↓
             </button>
@@ -3564,7 +3662,7 @@
               <table class="w-full text-left border-collapse text-xs">
                 <thead class="sticky top-0 bg-[#F8FAFC] border-b-2 border-[#1E293B] font-extrabold text-[#1E293B]">
                   <tr>
-                    <th class="p-2.5">Học sinh</th>
+                    <th class="p-2.5">Sinh viên</th>
                     <th class="p-2.5">Lớp</th>
                     <th class="p-2.5">Bài thi / Chuyên đề</th>
                     <th class="p-2.5">Đúng</th>
